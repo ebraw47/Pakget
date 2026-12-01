@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import Script from "next/script";
 import type { Metadata } from "next";
+import ScreenshotGallery from "@/components/ScreenshotGallery";
 import { imageObjectLicensing } from "@/lib/schemaImageLicensing";
 import {
   APK_DETAILS,
@@ -14,12 +15,9 @@ import {
   FAQS,
   FEATURES,
   GAME_GROUPS,
-  HERO_COVER,
   HERO_IMAGE,
-  HERO_VIDEO,
   HOME_META,
   PROMO_IMAGES,
-  PROMO_VIDEOS,
   INSTALL_NOTES,
   LOGIN_STEPS,
   PAYMENT_METHODS,
@@ -34,21 +32,22 @@ import {
 export const metadata: Metadata = {
   title: {
     default: HOME_META.title,
-    template: "%s | W88 Game",
+    template: "%s | Pakget",
   },
   description: HOME_META.description,
   keywords: [
-    "W88 Game",
-    "w88 game download",
-    "w88 game apk",
-    "w88 game pakistan",
-    "w88 game app",
-    "download w88 game",
-    "w88 game jazzcash",
-    "w88 game easypaisa",
-    "w88 game real money",
-    "w88 game slots",
-    "w88 game live casino",
+    "Pakget",
+    "pakget download",
+    "pakget apk",
+    "pakget pakistan",
+    "pakget app",
+    "download pakget",
+    "pakget jazzcash",
+    "pakget easypaisa",
+    "pakget real money",
+    "pakget aviator",
+    "pakget login",
+    "pakget bonus",
     "earning app pakistan 2026",
   ],
   openGraph: {
@@ -56,16 +55,16 @@ export const metadata: Metadata = {
     description: HOME_META.description,
     images: [
       {
-        url: "https://w88game.com.pk/w88-game-logo.webp",
-        width: 1024,
-        height: 1024,
-        alt: "W88 Game official logo",
+        url: "https://pakgetapk.com.pk/pakget-hero-logo.webp",
+        width: 284,
+        height: 284,
+        alt: "Pakget official logo",
       },
       {
-        url: "https://w88game.com.pk/feature/og-image.webp",
-        width: 1024,
-        height: 1024,
-        alt: "W88 Game APK guide for Pakistani players",
+        url: "https://pakgetapk.com.pk/feature/og-image.webp",
+        width: 382,
+        height: 652,
+        alt: "Pakget APK guide for Pakistani players",
       },
     ],
     type: "website",
@@ -75,8 +74,8 @@ export const metadata: Metadata = {
     title: HOME_META.title,
     description: HOME_META.description,
     images: [
-      "https://w88game.com.pk/feature/twitter-card.webp",
-      "https://w88game.com.pk/w88-game-logo.webp",
+      "https://pakgetapk.com.pk/feature/twitter-card.webp",
+      "https://pakgetapk.com.pk/pakget-logo.webp",
     ],
   },
 };
@@ -87,10 +86,10 @@ function DownloadButton({ className = "" }: { className?: string }) {
       href={DOWNLOAD_URL}
       target="_blank"
       rel="noopener noreferrer"
-      className={`relative flex items-center px-8 py-4 text-white font-semibold text-lg rounded-full border-2 border-[#FF8A45] hover:bg-[#FF8A45]/10 transition-all group ${className}`}
+      className={`relative flex items-center px-8 py-4 text-white font-semibold text-lg rounded-full border-2 border-[#3B9EFF] hover:bg-[#3B9EFF]/10 transition-all group ${className}`}
     >
       <span>DOWNLOAD NOW</span>
-      <div className="ml-3 bg-[#FF5C2B] rounded-full p-2 group-hover:scale-110 transition-transform">
+      <div className="ml-3 bg-[#1E6FFF] rounded-full p-2 group-hover:scale-110 transition-transform">
         <svg
           className="w-5 h-5"
           fill="none"
@@ -116,24 +115,24 @@ export default function Home() {
     "@graph": [
       {
         "@type": "WebSite",
-        "@id": "https://w88game.com.pk/#website",
-        url: "https://w88game.com.pk/",
-        name: "W88 Game",
+        "@id": "https://pakgetapk.com.pk/#website",
+        url: "https://pakgetapk.com.pk/",
+        name: "Pakget",
         description: HOME_META.description,
         inLanguage: "en-US",
       },
       {
         "@type": "WebPage",
-        "@id": "https://w88game.com.pk/#webpage",
-        url: "https://w88game.com.pk/",
+        "@id": "https://pakgetapk.com.pk/#webpage",
+        url: "https://pakgetapk.com.pk/",
         name: HOME_META.title,
         description: HOME_META.description,
-        isPartOf: { "@id": "https://w88game.com.pk/#website" },
+        isPartOf: { "@id": "https://pakgetapk.com.pk/#website" },
         speakable: {
           "@type": "SpeakableSpecification",
           cssSelector: [
             "#overview",
-            "#what-is-w88-game",
+            "#what-is-pakget",
             "#why-trending",
             "#download",
             "#features",
@@ -147,40 +146,40 @@ export default function Home() {
         },
         primaryImageOfPage: {
           "@type": "ImageObject",
-          url: "https://w88game.com.pk/w88-game-logo.webp",
-          width: 1024,
-          height: 1024,
-          name: "W88 Game",
-          description: "Official W88 Game logo used across the Pakistan APK guide.",
+          url: "https://pakgetapk.com.pk/pakget-hero-logo.webp",
+          width: 284,
+          height: 284,
+          name: "Pakget",
+          description: "Official Pakget logo used across the Pakistan APK guide.",
           ...imageObjectLicensing,
         },
       },
       {
         "@type": "Organization",
-        "@id": "https://w88game.com.pk/#organization",
-        name: "W88 Game",
-        url: "https://w88game.com.pk/",
+        "@id": "https://pakgetapk.com.pk/#organization",
+        name: "Pakget",
+        url: "https://pakgetapk.com.pk/",
         logo: {
           "@type": "ImageObject",
-          url: "https://w88game.com.pk/w88-game-logo.webp",
-          width: 1024,
-          height: 1024,
+          url: "https://pakgetapk.com.pk/pakget-hero-logo.webp",
+          width: 284,
+          height: 284,
           ...imageObjectLicensing,
-          creditText: "W88 Game logo",
+          creditText: "Pakget logo",
         },
         contactPoint: {
           "@type": "ContactPoint",
-          email: "support@w88game.com.pk",
+          email: "support@pakgetapk.com.pk",
           contactType: "Customer Support",
           areaServed: "PK",
         },
       },
       {
         "@type": "SoftwareApplication",
-        name: "W88 Game",
+        name: "Pakget",
         operatingSystem: "Android",
         applicationCategory: "GameApplication",
-        image: "https://w88game.com.pk/w88-game-logo.webp",
+        image: "https://pakgetapk.com.pk/pakget-hero-logo.webp",
         offers: {
           "@type": "Offer",
           price: "0",
@@ -188,20 +187,20 @@ export default function Home() {
         },
         aggregateRating: {
           "@type": "AggregateRating",
-          ratingValue: "4.2",
+          ratingValue: "4.1",
           bestRating: "5",
-          ratingCount: "87123",
+          ratingCount: "18450",
         },
         downloadUrl: DOWNLOAD_URL,
-        softwareVersion: "V2.1",
-        fileSize: "14MB",
+        softwareVersion: "Latest 2026",
+        fileSize: "12MB",
         description: HOME_META.description,
         screenshot: APP_SCREENSHOTS.map(
-          (shot) => `https://w88game.com.pk${shot.src}`,
+          (shot) => `https://pakgetapk.com.pk${shot.src}`,
         ),
         author: {
           "@type": "Organization",
-          name: "W88 Game",
+          name: "Pakget",
         },
       },
       {
@@ -217,9 +216,9 @@ export default function Home() {
       },
       {
         "@type": "HowTo",
-        name: "How to download and install W88 Game APK on Android",
+        name: "How to download and install Pakget APK on Android",
         description:
-          "Step-by-step guide to download the official W88 Game APK in Pakistan and install it safely.",
+          "Step-by-step guide to download the official Pakget APK in Pakistan and install it safely.",
         step: DOWNLOAD_STEPS.map((text, index) => ({
           "@type": "HowToStep",
           position: index + 1,
@@ -238,36 +237,27 @@ export default function Home() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
       />
 
-      <section className="relative overflow-hidden border-b border-[#FFC933]/15 bg-[#07111F]">
-        <Image
-          src={HERO_COVER.src}
-          alt={HERO_COVER.alt}
-          title="W88 Game hero background cover"
-          fill
-          className="object-cover object-[center_35%] blur-[2px] scale-110 sm:object-[center_40%] sm:scale-105"
-          priority
-          fetchPriority="high"
-          quality={95}
-          sizes="100vw"
+      <section className="relative overflow-hidden bg-[#07111F]">
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 bg-gradient-to-br from-[#0B1628] via-[#07111F] to-[#07111F]"
         />
         <div
           aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/40 to-black/20"
+          className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(47,128,255,0.16),transparent_55%)]"
         />
         <div
           aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-t from-[#100E0C] via-[#100E0C]/40 to-black/25"
+          className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-b from-transparent via-[#07111F]/80 to-[#07111F]"
         />
 
         <div className="relative z-10 mx-auto max-w-7xl px-4 py-10 md:px-8 md:py-16">
-          <div className="md:flex md:items-start md:justify-between md:space-x-12 lg:space-x-20">
+          <div className="md:flex md:items-center md:justify-between md:space-x-12 lg:space-x-20">
             <div className="md:w-1/2 space-y-6">
               <div className="space-y-4">
-                <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold drop-shadow-[0_2px_12px_rgba(0,0,0,0.8)]">
-                  <span className="text-white">W88 Game</span>
-                </h1>
+                <h1 className="sr-only">Pakget</h1>
                 <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold drop-shadow-[0_2px_12px_rgba(0,0,0,0.8)]">
-                  <span className="text-[#FFC933]">
+                  <span className="text-[#2F80FF]">
                     Download APK for Android
                   </span>{" "}
                   <span className="text-white">
@@ -278,14 +268,14 @@ export default function Home() {
 
               <p className="text-lg text-gray-200 leading-relaxed drop-shadow-[0_1px_8px_rgba(0,0,0,0.7)]">
                 <Link href="/" className="text-accent hover:underline">
-                  W88 Game
+                  Pakget
                 </Link>{" "}
-                is a rising Android casino and sports APK in Pakistan with
-                slots, live studio tables, fishing rooms and cricket-friendly
-                markets in one lobby. Fund your wallet with JazzCash or
-                EasyPaisa, claim event bonuses, and withdraw winnings after
-                verified play. This guide covers the official APK path, account
-                setup, payments and safety checks for version 2.1.
+                is a rising Android gaming APK in Pakistan with Aviator,
+                hot lobby games, mystery bonuses and invite rewards in one
+                install. Fund your wallet with JazzCash, EasyPaisa or crypto,
+                then withdraw after verified play. This guide covers the
+                official APK path, account setup, payments and safety checks
+                for the latest 2026 build.
               </p>
 
               <div className="flex justify-center my-8 md:justify-start">
@@ -294,70 +284,39 @@ export default function Home() {
 
               <div className="flex flex-row gap-4 justify-center md:justify-start mt-8 mb-4">
                 <div className="bg-black/55 backdrop-blur-sm border border-white/10 p-6 rounded-2xl text-center flex-1 max-w-[180px]">
-                  <div className="text-white text-2xl font-bold mb-1">1M+</div>
+                  <div className="text-white text-2xl font-bold mb-1">100K+</div>
                   <div className="text-gray-300 text-sm">Downloads</div>
                 </div>
                 <div className="bg-black/55 backdrop-blur-sm border border-white/10 p-6 rounded-2xl text-center flex-1 max-w-[180px]">
-                  <div className="text-[#FFC933] text-2xl font-bold mb-1">
-                    4.2★
+                  <div className="text-[#2F80FF] text-2xl font-bold mb-1">
+                    4.1★
                   </div>
-                  <div className="text-gray-300 text-sm">87K+ Ratings</div>
+                  <div className="text-gray-300 text-sm">18K+ Ratings</div>
                 </div>
                 <div className="bg-black/55 backdrop-blur-sm border border-white/10 p-6 rounded-2xl text-center flex-1 max-w-[180px]">
-                  <div className="text-white text-2xl font-bold mb-1">14MB</div>
+                  <div className="text-white text-2xl font-bold mb-1">~12MB</div>
                   <div className="text-gray-300 text-sm">App Size</div>
                 </div>
               </div>
 
               <p className="text-gray-300 text-sm text-center md:text-left italic">
-                Free · Android · Casino &amp; Sports · Available for Android
+                Free · Android · Aviator &amp; Hot Games · Available for Android
                 devices
               </p>
             </div>
 
-            <figure className="mt-8 md:mt-0 md:w-1/2 flex flex-col items-center md:items-end">
-              <div className="relative w-[240px] sm:w-[280px] md:w-[300px]">
-                <div className="relative rounded-[2.4rem] border-[6px] border-[#2A2420] bg-[#090807] p-[5px] shadow-[0_28px_70px_rgba(0,0,0,0.55)] ring-1 ring-[#FFC933]/35">
-                  <span
-                    aria-hidden="true"
-                    className="absolute -left-[9px] top-28 h-12 w-[4px] rounded-l bg-[#40372F]"
-                  />
-                  <span
-                    aria-hidden="true"
-                    className="absolute -right-[9px] top-36 h-16 w-[4px] rounded-r bg-[#40372F]"
-                  />
-                  <div
-                    aria-hidden="true"
-                    className="absolute left-1/2 top-[5px] z-10 h-5 w-24 -translate-x-1/2 rounded-b-2xl bg-[#090807]"
-                  >
-                    <span className="absolute left-1/2 top-1.5 h-1.5 w-8 -translate-x-1/2 rounded-full bg-[#332D28]" />
-                  </div>
-                  <div className="overflow-hidden rounded-[1.9rem] bg-black aspect-[1080/1920]">
-                    <video
-                      className="h-full w-full object-cover"
-                      src={HERO_VIDEO.src}
-                      poster={HERO_VIDEO.poster}
-                      width={HERO_VIDEO.width}
-                      height={HERO_VIDEO.height}
-                      autoPlay
-                      muted
-                      loop
-                      playsInline
-                      preload="metadata"
-                      controls
-                      title={HERO_VIDEO.title}
-                      aria-label={HERO_VIDEO.title}
-                    />
-                  </div>
-                </div>
-              </div>
+            <figure className="mt-10 md:mt-0 md:w-1/2 flex flex-col items-center md:items-end">
               <Image
                 src={HERO_IMAGE.src}
                 alt={HERO_IMAGE.alt}
-                width={64}
-                height={64}
-                className="sr-only"
+                title="Pakget"
+                width={HERO_IMAGE.width}
+                height={HERO_IMAGE.height}
+                className="h-auto w-[220px] sm:w-[260px] md:w-[300px] lg:w-[340px] object-contain drop-shadow-[0_20px_50px_rgba(47,128,255,0.25)]"
                 priority
+                fetchPriority="high"
+                quality={95}
+                sizes="(max-width: 768px) 260px, 340px"
               />
             </figure>
           </div>
@@ -365,8 +324,8 @@ export default function Home() {
       </section>
 
       <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto" id="download">
-        <h2 className="text-2xl md:text-3xl font-bold mb-8 text-[#FFC933]">
-          W88 Game APK Details
+        <h2 className="text-2xl md:text-3xl font-bold mb-8 text-[#2F80FF]">
+          Pakget APK Details
         </h2>
         <div className="overflow-hidden rounded-2xl shadow-2xl border border-gray-800">
           <div className="overflow-x-auto">
@@ -377,8 +336,8 @@ export default function Home() {
                     key={row.label}
                     className={
                       index % 2 === 0
-                        ? "bg-[#1C1814]/50"
-                        : "bg-[#100E0C]/50"
+                        ? "bg-[#0F1A2C]/50"
+                        : "bg-[#07111F]/50"
                     }
                   >
                     <td className="py-4 px-6 text-left font-medium text-white">
@@ -397,52 +356,53 @@ export default function Home() {
 
       <section id="overview" className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
-          <h2 className="text-3xl font-bold mb-8 text-[#FFC933]">
-            W88 Game Overview for Pakistani Players
+          <h2 className="text-3xl font-bold mb-8 text-[#2F80FF]">
+            Pakget Overview for Pakistani Players
           </h2>
           <div className="space-y-6">
             <p className="text-gray-300 leading-relaxed">
-              W88 Game brings a full casino-and-sports lobby to Android phones
-              used across Pakistan. Instead of focusing on one genre only, the
-              app mixes slots such as Chest Frenzy and Heart of Atlantis, live
-              studio rooms, fishing, card tables and cricket-friendly sports
-              markets. That wider lobby is a clear gap many thin competitor
-              pages skip when they only mention a short feature list.
+              Pakget brings Aviator, hot lobby games and promo tools to Android
+              phones used across Pakistan. Instead of focusing on one genre
+              only, the app mixes crash-style rounds, recommendation campaigns,
+              redeem codes and invite rewards. That wider lobby is a clear gap
+              many thin competitor pages skip when they only mention a short
+              feature list.
             </p>
             <p className="text-gray-300 leading-relaxed">
               The wallet side matters just as much as the games. Players can
-              top up with JazzCash or EasyPaisa, track promo rebates, invite
-              friends from the referral screen, and request withdrawals after
-              binding payout details. If you want one APK for both entertainment
-              and local-wallet cash play, W88 Game is built for that routine.
+              top up with JazzCash, EasyPaisa or crypto, track mystery bonuses,
+              invite friends from the referral screen, and request withdrawals
+              after binding payout details. If you want one APK for both
+              entertainment and local-wallet cash play, Pakget is built for that
+              routine.
             </p>
           </div>
         </div>
       </section>
 
       <section
-        id="what-is-w88-game"
+        id="what-is-pakget"
         className="py-12 px-4 md:px-8 max-w-7xl mx-auto"
       >
         <div className="bg-secondary rounded-xl p-8">
-          <h2 className="text-3xl font-bold mb-8 text-[#FFC933]">
-            What Is W88 Game and Who Is It For?
+          <h2 className="text-3xl font-bold mb-8 text-[#2F80FF]">
+            What Is Pakget and Who Is It For?
           </h2>
           <div className="space-y-6">
             <p className="text-gray-300 leading-relaxed">
-              W88 Game is an Android real-money gaming app aimed at users who
-              want quick sessions with a withdrawable balance. Searchers usually
-              look for the APK, JazzCash deposits, bonuses and whether cash-outs
+              Pakget is an Android real-money gaming app aimed at users who want
+              quick sessions with a withdrawable balance. Searchers usually look
+              for the APK, JazzCash deposits, bonuses and whether cash-outs
               actually reach EasyPaisa. This site answers those intents with
               practical steps instead of generic hype.
             </p>
             <p className="text-gray-300 leading-relaxed">
               The app fits beginners who need simple menus, as well as regular
-              players who check VIP progress, recharge rebates and invite
-              commissions. Students and workers who prefer short mobile sessions
-              often start with lower stakes, then move into live tables or
-              sports markets once they understand the lobby. Responsible limits
-              should stay part of every W88 Game session.
+              players who check invite progress, redeem codes and Aviator
+              sessions. Students and workers who prefer short mobile sessions
+              often start with lower stakes, then move into hot rooms once they
+              understand the lobby. Responsible limits should stay part of every
+              Pakget session.
             </p>
           </div>
         </div>
@@ -453,25 +413,24 @@ export default function Home() {
         className="py-12 px-4 md:px-8 max-w-7xl mx-auto"
       >
         <div className="bg-secondary rounded-xl p-8">
-          <h2 className="text-3xl font-bold mb-8 text-[#FFC933]">
-            Why W88 Game Is Trending in Pakistan
+          <h2 className="text-3xl font-bold mb-8 text-[#2F80FF]">
+            Why Pakget Is Trending in Pakistan
           </h2>
           <div className="space-y-6">
             <p className="text-gray-300 leading-relaxed">
-              Pakistani interest around W88 Game keeps rising because the app
-              pairs familiar local wallets with a busy event calendar. Welcome
-              matches, member-day deposit boosts, invite rewards and recharge
-              rebates give people a reason to reopen the Promo tab. Competitor
-              pages often list bonuses as bullets only; here the focus is how
-              those offers connect to JazzCash and EasyPaisa deposits.
+              Pakistani interest around Pakget keeps rising because the app
+              pairs familiar local wallets with active promo creatives. Mystery
+              bonuses, recommendation rewards, redeem codes and invite tools
+              give people a reason to reopen the Promo tab. Competitor pages
+              often list bonuses as bullets only; here the focus is how those
+              offers connect to JazzCash, EasyPaisa and crypto deposits.
             </p>
             <p className="text-gray-300 leading-relaxed">
               Social sharing also fuels growth. The invite screen makes it easy
-              to copy a code, save a QR or send links on WhatsApp and other
-              apps. When friends join and play, referral-style rewards can
-              become a second path beside table wins. Combined with a light APK
-              and English/Urdu friendly menus, W88 Game spreads quickly on
-              mid-range Android phones.
+              to share a referral link on WhatsApp and other apps. When friends
+              join and play, referral-style rewards can become a second path
+              beside table wins. Combined with a light APK and clear menus,
+              Pakget spreads quickly on mid-range Android phones.
             </p>
           </div>
         </div>
@@ -479,8 +438,8 @@ export default function Home() {
 
       <section id="how-to-start" className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
-          <h2 className="text-3xl font-bold mb-8 text-[#FFC933]">
-            Get Started with W88 Game in a Few Minutes
+          <h2 className="text-3xl font-bold mb-8 text-[#2F80FF]">
+            Get Started with Pakget in a Few Minutes
           </h2>
           <div className="space-y-4">
             <p className="text-gray-300 leading-relaxed">
@@ -508,53 +467,31 @@ export default function Home() {
               <li>Register with your mobile number and verify the OTP.</li>
               <li>Open Promo to review active bonuses before depositing.</li>
               <li>
-                Add a small JazzCash or EasyPaisa amount and choose a low-stake
-                game first.
+                Add a small JazzCash, EasyPaisa or crypto amount and choose a
+                low-stake game first.
               </li>
             </ol>
           </div>
         </div>
       </section>
 
-      <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
-        <div className="rounded-2xl border border-[#FFC933]/15 bg-[#100E0C] p-5 md:p-8">
-          <h2 className="mb-4 text-center text-3xl font-bold text-[#FFC933] md:text-4xl">
-            W88 Game Visuals &amp; Featured Titles
+      <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto" id="screenshots">
+        <div className="rounded-2xl border border-[#2F80FF]/15 bg-[#07111F] p-5 md:p-8">
+          <h2 className="mb-4 text-center text-3xl font-bold text-[#2F80FF] md:text-4xl">
+            Pakget App Screenshot Gallery
           </h2>
-          <p className="mx-auto mb-12 max-w-2xl text-center text-gray-300">
-            These artworks show the Pakistan guide, live studio feel, Chest
-            Frenzy, Heart of Atlantis and promotion creatives you will see
-            across W88 Game marketing.
+          <p className="mx-auto mb-10 max-w-2xl text-center text-gray-300">
+            Swipe or use the arrows to browse registration, login, deposits,
+            withdrawals, Aviator, bonuses and invite screens from the Pakget app.
           </p>
-          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {APP_SCREENSHOTS.map((screenshot) => (
-              <figure key={screenshot.src} className="mx-auto w-full">
-                <div className="overflow-hidden rounded-2xl border border-[#FFC933]/25 bg-[#090807] shadow-[0_20px_50px_rgba(0,0,0,0.45)]">
-                  <Image
-                    src={screenshot.src}
-                    alt={screenshot.alt}
-                    title={screenshot.title}
-                    width={screenshot.width}
-                    height={screenshot.height}
-                    className="h-auto w-full object-cover"
-                    loading="lazy"
-                    quality={85}
-                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 45vw, 360px"
-                  />
-                </div>
-                <figcaption className="mt-4 text-center font-semibold text-gray-200">
-                  {screenshot.title}
-                </figcaption>
-              </figure>
-            ))}
-          </div>
+          <ScreenshotGallery slides={APP_SCREENSHOTS} />
         </div>
       </section>
 
       <section id="features" className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
           <h2 className="text-2xl md:text-3xl font-bold mb-8 text-accent">
-            Main Features Inside the W88 Game App
+            Main Features Inside the Pakget App
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {FEATURES.map((feature, index) => (
@@ -575,12 +512,12 @@ export default function Home() {
       <section id="games" className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
           <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">
-            Popular Games You Can Open in W88 Game
+            Popular Games You Can Open in Pakget
           </h2>
           <div className="space-y-8">
             {GAME_GROUPS.map((group) => (
               <div key={group.title}>
-                <h3 className="text-2xl font-semibold mb-4 text-[#FFC933]">
+                <h3 className="text-2xl font-semibold mb-4 text-[#2F80FF]">
                   {group.title}
                 </h3>
                 <p className="text-gray-300 mb-4">{group.intro}</p>
@@ -598,14 +535,14 @@ export default function Home() {
       <section id="bonuses" className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
           <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">
-            Bonuses, Rebates and Invite Rewards on W88 Game
+            Bonuses, Redeem Codes and Invite Rewards on Pakget
           </h2>
 
           <div className="mb-10 grid grid-cols-1 gap-6 md:grid-cols-2">
             {PROMO_IMAGES.map((promo) => (
               <figure
                 key={promo.src}
-                className="overflow-hidden rounded-2xl border border-[#FFC933]/25 bg-[#1C1814] shadow-[0_20px_50px_rgba(0,0,0,0.35)]"
+                className="overflow-hidden rounded-2xl border border-[#2F80FF]/25 bg-[#0F1A2C] shadow-[0_20px_50px_rgba(0,0,0,0.35)]"
               >
                 <Image
                   src={promo.src}
@@ -615,11 +552,11 @@ export default function Home() {
                   height={promo.height}
                   className="h-auto w-full object-cover"
                   loading="lazy"
-                  quality={85}
+                  quality={95}
                   sizes="(max-width: 768px) 100vw, 50vw"
                 />
                 <figcaption className="space-y-1 p-4">
-                  <h3 className="text-lg font-semibold text-[#FFC933]">
+                  <h3 className="text-lg font-semibold text-[#2F80FF]">
                     {promo.title}
                   </h3>
                   <p className="text-sm text-gray-300">{promo.caption}</p>
@@ -630,8 +567,8 @@ export default function Home() {
 
           <div className="space-y-6">
             {BONUSES.map((bonus, index) => (
-              <div key={bonus.title} className="bg-[#1C1814] p-6 rounded-lg">
-                <h3 className="text-xl font-semibold mb-4 text-[#FFC933]">
+              <div key={bonus.title} className="bg-[#0F1A2C] p-6 rounded-lg">
+                <h3 className="text-xl font-semibold mb-4 text-[#2F80FF]">
                   {index + 1}. {bonus.title}
                 </h3>
                 <p className="text-gray-300">{bonus.body}</p>
@@ -639,73 +576,13 @@ export default function Home() {
             ))}
           </div>
 
-          <div className="mt-12 space-y-12">
-            <h3 className="text-2xl font-bold text-[#FFC933]">
-              Individual Promo Videos
-            </h3>
-            {PROMO_VIDEOS.map((video, index) => (
-              <article
-                key={video.id}
-                id={video.id}
-                className="overflow-hidden rounded-2xl border border-gray-800 bg-[#1C1814] p-5 md:p-8"
-              >
-                <div
-                  className={`flex flex-col gap-6 ${
-                    index % 2 === 1 ? "lg:flex-row-reverse" : "lg:flex-row"
-                  } lg:items-center`}
-                >
-                  <div className="lg:w-1/2">
-                    <p className="mb-2 text-sm font-semibold uppercase tracking-wide text-[#FFC933]/80">
-                      Promo video {index + 1}
-                    </p>
-                    <h4 className="mb-3 text-2xl font-bold text-white">
-                      {video.title}
-                    </h4>
-                    <p className="mb-4 text-gray-300 leading-relaxed">
-                      {video.body}
-                    </p>
-                    <p className="text-sm text-gray-400">{video.caption}</p>
-                  </div>
-                  <div className="lg:w-1/2">
-                    <div
-                      className={`mx-auto overflow-hidden rounded-2xl border border-[#FFC933]/25 bg-black shadow-[0_20px_50px_rgba(0,0,0,0.45)] ${
-                        video.aspect === "portrait"
-                          ? "max-w-[280px]"
-                          : "max-w-[420px]"
-                      }`}
-                    >
-                      <video
-                        className={`h-auto w-full object-cover ${
-                          video.aspect === "portrait"
-                            ? "aspect-[1080/1920]"
-                            : "aspect-square"
-                        }`}
-                        src={video.src}
-                        poster={video.poster}
-                        width={video.width}
-                        height={video.height}
-                        controls
-                        playsInline
-                        preload="metadata"
-                        title={video.title}
-                        aria-label={video.title}
-                      >
-                        <source src={video.src} type="video/mp4" />
-                      </video>
-                    </div>
-                  </div>
-                </div>
-              </article>
-            ))}
-          </div>
-
           <p className="text-gray-300 mt-6">
             For deeper promo rules, read the{" "}
             <Link
-              href="/blog/w88-game-bonuses-vip-referral-guide"
+              href="/blog/pakget-bonuses-invite-redeem-guide"
               className="text-accent hover:underline"
             >
-              bonuses, VIP and referral guide
+              bonuses, invite and redeem guide
             </Link>
             .
           </p>
@@ -715,7 +592,7 @@ export default function Home() {
       <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
           <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">
-            How to Download the Official W88 Game APK
+            How to Download the Official Pakget APK
           </h2>
           <ol className="list-decimal pl-5 space-y-3 text-gray-300 mb-8">
             {DOWNLOAD_STEPS.map((step) => (
@@ -728,7 +605,7 @@ export default function Home() {
           <p className="text-gray-300 mt-6">
             Need a longer walkthrough? Visit the{" "}
             <Link
-              href="/download-w88-game"
+              href="/download-pakget"
               className="text-accent hover:underline"
             >
               dedicated download page
@@ -741,7 +618,7 @@ export default function Home() {
       <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
           <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">
-            Install W88 Game on Android Safely
+            Install Pakget on Android Safely
           </h2>
           <ul className="list-disc pl-5 space-y-3 text-gray-300">
             {INSTALL_NOTES.map((note) => (
@@ -754,7 +631,7 @@ export default function Home() {
       <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
           <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">
-            Device Requirements for W88 Game
+            Device Requirements for Pakget
           </h2>
           <div className="overflow-hidden rounded-2xl border border-gray-800">
             <table className="min-w-full divide-y divide-gray-800">
@@ -764,8 +641,8 @@ export default function Home() {
                     key={row.label}
                     className={
                       index % 2 === 0
-                        ? "bg-[#1C1814]/50"
-                        : "bg-[#100E0C]/50"
+                        ? "bg-[#0F1A2C]/50"
+                        : "bg-[#07111F]/50"
                     }
                   >
                     <td className="py-4 px-6 font-medium text-white">
@@ -786,11 +663,11 @@ export default function Home() {
       >
         <div className="bg-secondary rounded-xl p-8">
           <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">
-            Create an Account and Login on W88 Game
+            Create an Account and Login on Pakget
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            <div className="bg-[#1C1814] p-6 rounded-lg">
-              <h3 className="text-xl font-semibold mb-4 text-[#FFC933]">
+            <div className="bg-[#0F1A2C] p-6 rounded-lg">
+              <h3 className="text-xl font-semibold mb-4 text-[#2F80FF]">
                 Registration Steps
               </h3>
               <ol className="list-decimal pl-5 space-y-2 text-gray-300">
@@ -799,8 +676,8 @@ export default function Home() {
                 ))}
               </ol>
             </div>
-            <div className="bg-[#1C1814] p-6 rounded-lg">
-              <h3 className="text-xl font-semibold mb-4 text-[#FFC933]">
+            <div className="bg-[#0F1A2C] p-6 rounded-lg">
+              <h3 className="text-xl font-semibold mb-4 text-[#2F80FF]">
                 Login Steps
               </h3>
               <ol className="list-decimal pl-5 space-y-2 text-gray-300">
@@ -813,7 +690,7 @@ export default function Home() {
           <p className="text-gray-300 mt-6">
             For a deeper account walkthrough, read the{" "}
             <Link
-              href="/blog/w88-game-registration-login-guide"
+              href="/blog/pakget-registration-login-guide"
               className="text-accent hover:underline"
             >
               registration and login guide
@@ -830,12 +707,12 @@ export default function Home() {
         <div className="bg-secondary rounded-xl p-8 space-y-10">
           <div>
             <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">
-              JazzCash, EasyPaisa and Wallet Options in W88 Game
+              JazzCash, EasyPaisa and Crypto Options in Pakget
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {PAYMENT_METHODS.map((method) => (
-                <div key={method.title} className="bg-[#1C1814] p-6 rounded-lg">
-                  <h3 className="text-xl font-semibold mb-3 text-[#FFC933]">
+                <div key={method.title} className="bg-[#0F1A2C] p-6 rounded-lg">
+                  <h3 className="text-xl font-semibold mb-3 text-[#2F80FF]">
                     {method.title}
                   </h3>
                   <p className="text-gray-300">{method.body}</p>
@@ -845,7 +722,7 @@ export default function Home() {
             <p className="text-gray-300 mt-6">
               Prefer a focused wallet article? Read the{" "}
               <Link
-                href="/blog/w88-game-jazzcash-easypaisa-guide"
+                href="/blog/pakget-jazzcash-easypaisa-guide"
                 className="text-accent hover:underline"
               >
                 JazzCash and EasyPaisa guide
@@ -856,7 +733,7 @@ export default function Home() {
 
           <div>
             <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">
-              How to Add Money to Your W88 Game Wallet
+              How to Add Money to Your Pakget Wallet
             </h2>
             <ol className="list-decimal pl-5 space-y-2 text-gray-300 mb-4">
               {DEPOSIT_STEPS.map((step) => (
@@ -866,7 +743,7 @@ export default function Home() {
             <p className="text-gray-300">
               Full deposit screenshots and troubleshooting live on the{" "}
               <Link
-                href="/deposit-money-in-w88-game"
+                href="/deposit-money-in-pakget"
                 className="text-accent hover:underline"
               >
                 deposit money guide
@@ -877,7 +754,7 @@ export default function Home() {
 
           <div>
             <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">
-              How to Withdraw Winnings from W88 Game
+              How to Withdraw Winnings from Pakget
             </h2>
             <ol className="list-decimal pl-5 space-y-2 text-gray-300 mb-4">
               {WITHDRAW_STEPS.map((step) => (
@@ -887,7 +764,7 @@ export default function Home() {
             <p className="text-gray-300">
               See limits, binding tips and cash-out checks on the{" "}
               <Link
-                href="/withdraw-money-from-w88-game"
+                href="/withdraw-money-from-pakget"
                 className="text-accent hover:underline"
               >
                 withdrawal guide
@@ -901,7 +778,7 @@ export default function Home() {
       <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
           <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">
-            Practical Tips to Play Smarter on W88 Game
+            Practical Tips to Play Smarter on Pakget
           </h2>
           <ul className="list-disc pl-5 space-y-3 text-gray-300">
             {TIPS.map((tip) => (
@@ -914,7 +791,7 @@ export default function Home() {
       <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
           <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">
-            What Changed in the Latest W88 Game Version
+            What Changed in the Latest Pakget Version
           </h2>
           <ul className="list-disc pl-5 space-y-3 text-gray-300">
             {WHATS_NEW.map((item) => (
@@ -927,11 +804,11 @@ export default function Home() {
       <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
           <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">
-            Pros and Cons of Using W88 Game
+            Pros and Cons of Using Pakget
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            <div className="bg-[#1C1814] p-6 rounded-lg">
-              <h3 className="text-xl font-semibold mb-3 text-[#FFC933]">
+            <div className="bg-[#0F1A2C] p-6 rounded-lg">
+              <h3 className="text-xl font-semibold mb-3 text-[#2F80FF]">
                 Pros
               </h3>
               <ul className="list-disc pl-5 space-y-2 text-gray-300">
@@ -940,8 +817,8 @@ export default function Home() {
                 ))}
               </ul>
             </div>
-            <div className="bg-[#1C1814] p-6 rounded-lg">
-              <h3 className="text-xl font-semibold mb-3 text-[#FFC933]">
+            <div className="bg-[#0F1A2C] p-6 rounded-lg">
+              <h3 className="text-xl font-semibold mb-3 text-[#2F80FF]">
                 Cons
               </h3>
               <ul className="list-disc pl-5 space-y-2 text-gray-300">
@@ -957,7 +834,7 @@ export default function Home() {
       <section id="safety" className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
           <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">
-            Safety Checks Before You Deposit on W88 Game
+            Safety Checks Before You Deposit on Pakget
           </h2>
           <p className="text-gray-300 leading-relaxed mb-4">
             Download only from this site&apos;s official button, protect OTPs,
@@ -969,10 +846,10 @@ export default function Home() {
           <p className="text-gray-300 leading-relaxed">
             For a fuller checklist, read{" "}
             <Link
-              href="/blog/is-w88-game-safe-pakistan"
+              href="/blog/is-pakget-safe-pakistan"
               className="text-accent hover:underline"
             >
-              Is W88 Game safe in Pakistan?
+              Is Pakget safe in Pakistan?
             </Link>
           </p>
         </div>
@@ -981,11 +858,11 @@ export default function Home() {
       <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
           <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">
-            How to Contact W88 Game Support
+            How to Contact Pakget Support
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="bg-[#1C1814] p-6 rounded-lg">
-              <h3 className="text-xl font-semibold mb-3 text-[#FFC933]">
+            <div className="bg-[#0F1A2C] p-6 rounded-lg">
+              <h3 className="text-xl font-semibold mb-3 text-[#2F80FF]">
                 In-App Support
               </h3>
               <p className="text-gray-300">
@@ -993,20 +870,20 @@ export default function Home() {
                 withdrawal questions tied to your account ID.
               </p>
             </div>
-            <div className="bg-[#1C1814] p-6 rounded-lg">
-              <h3 className="text-xl font-semibold mb-3 text-[#FFC933]">
+            <div className="bg-[#0F1A2C] p-6 rounded-lg">
+              <h3 className="text-xl font-semibold mb-3 text-[#2F80FF]">
                 Site Contact
               </h3>
               <p className="text-gray-300">
-                For guide feedback on w88game.com.pk, open the{" "}
+                For guide feedback on pakgetapk.com.pk, open the{" "}
                 <Link href="/contact-us" className="text-accent hover:underline">
                   contact page
                 </Link>
                 .
               </p>
             </div>
-            <div className="bg-[#1C1814] p-6 rounded-lg">
-              <h3 className="text-xl font-semibold mb-3 text-[#FFC933]">
+            <div className="bg-[#0F1A2C] p-6 rounded-lg">
+              <h3 className="text-xl font-semibold mb-3 text-[#2F80FF]">
                 FAQ First
               </h3>
               <p className="text-gray-300">
@@ -1020,16 +897,16 @@ export default function Home() {
 
       <section id="faq" className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
-          <h2 className="text-3xl font-bold mb-8 text-[#FFC933]">
-            Frequently Asked Questions about W88 Game
+          <h2 className="text-3xl font-bold mb-8 text-[#2F80FF]">
+            Frequently Asked Questions about Pakget
           </h2>
           <div className="space-y-4">
             {FAQS.map((item) => (
               <details
                 key={item.q}
-                className="group bg-[#1C1814]/50 rounded-xl border border-gray-700 hover:border-[#FFC933]/50 transition-all duration-300 shadow-md hover:shadow-lg"
+                className="group bg-[#0F1A2C]/50 rounded-xl border border-gray-700 hover:border-[#2F80FF]/50 transition-all duration-300 shadow-md hover:shadow-lg"
               >
-                <summary className="flex items-center justify-between p-4 cursor-pointer text-white font-medium hover:text-[#FFC933] transition-colors">
+                <summary className="flex items-center justify-between p-4 cursor-pointer text-white font-medium hover:text-[#2F80FF] transition-colors">
                   {item.q}
                   <span className="transition group-open:rotate-180">
                     <svg
@@ -1059,17 +936,17 @@ export default function Home() {
       <section className="pt-12 pb-4 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
           <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">
-            Final Verdict on W88 Game for Pakistan
+            Final Verdict on Pakget for Pakistan
           </h2>
           <div className="space-y-4">
             <p className="text-gray-300">
-              W88 Game stands out when you want one Android APK with a mixed
-              lobby, local wallet support and active promo tools. Use the
-              official download, finish account security steps, start with a
-              controlled deposit, and lean on the dedicated deposit, withdraw and
-              safety guides when you need detail. Play for entertainment first,
-              keep limits clear, and W88 Game becomes a clearer, more practical
-              option than thin competitor pages that skip real wallet guidance.
+              Pakget stands out when you want one Android APK with Aviator,
+              local wallet support and active promo tools. Use the official
+              download, finish account security steps, start with a controlled
+              deposit, and lean on the dedicated deposit, withdraw and safety
+              guides when you need detail. Play for entertainment first, keep
+              limits clear, and Pakget becomes a clearer, more practical option
+              than thin competitor pages that skip real wallet guidance.
             </p>
             <div className="flex justify-center pt-4">
               <DownloadButton />

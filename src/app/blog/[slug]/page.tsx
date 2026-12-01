@@ -15,33 +15,33 @@ type Props = {
 };
 
 const BLOG_IMAGES = {
-  "w88-game-registration-login-guide": {
-    src: "/w88-game-guide.webp",
-    alt: "W88 Game brand guide used for registration and login management",
-    title: "W88 Game account and login guide art",
-    width: 850,
-    height: 395,
+  "pakget-registration-login-guide": {
+    src: "/pakgetapk-game-login.webp",
+    alt: "Pakget login screen used for registration and login guidance",
+    title: "Pakget account and login guide art",
+    width: 651,
+    height: 1024,
   },
-  "w88-game-bonuses-vip-referral-guide": {
-    src: "/W88-GAME-PAKISTAN-GUIDEw88-PRDEPL26.webp",
-    alt: "W88 Game promotion artwork for bonuses and referral rewards",
-    title: "W88 Game bonuses and referral rewards art",
-    width: 850,
-    height: 395,
+  "pakget-bonuses-invite-redeem-guide": {
+    src: "/pakgetapk-slide-mystery-bonus.webp",
+    alt: "Pakgetapk.com.pk mystery bonus banner for bonuses and invite rewards",
+    title: "Pakget bonuses and invite rewards art",
+    width: 1024,
+    height: 236,
   },
-  "is-w88-game-safe-pakistan": {
-    src: "/W88-GAME-PAKISTAN-GUIDE.webp",
-    alt: "W88 Game Pakistan guide used when checking app offers and account safety",
-    title: "W88 Game safety guide artwork",
-    width: 850,
-    height: 395,
+  "is-pakget-safe-pakistan": {
+    src: "/pakgetapk-game-regsiter.webp",
+    alt: "Pakget registration screen used when checking app offers and account safety",
+    title: "Pakget safety guide artwork",
+    width: 960,
+    height: 1508,
   },
-  "w88-game-jazzcash-easypaisa-guide": {
-    src: "/W88-GAME-PAKISTAN-GUIDEw88-PRDEPL26.webp",
-    alt: "W88 Game deposit artwork for JazzCash and EasyPaisa wallet guide",
-    title: "W88 Game JazzCash and EasyPaisa guide art",
-    width: 850,
-    height: 395,
+  "pakget-jazzcash-easypaisa-guide": {
+    src: "/pakgetapk-game-deposit_1.webp",
+    alt: "Pakget deposit artwork for JazzCash and EasyPaisa wallet guide",
+    title: "Pakget JazzCash and EasyPaisa guide art",
+    width: 960,
+    height: 1508,
   },
 } as const;
 
@@ -100,11 +100,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     return {};
   }
 
-  const url = `https://w88game.com.pk/blog/${post.slug}`;
+  const url = `https://pakgetapk.com.pk/blog/${post.slug}`;
   const image = BLOG_IMAGES[post.slug as keyof typeof BLOG_IMAGES];
   const imageUrl = image
-    ? `https://w88game.com.pk${image.src}`
-    : "https://w88game.com.pk/feature/og-image.webp";
+    ? `https://pakgetapk.com.pk${image.src}`
+    : "https://pakgetapk.com.pk/feature/og-image.webp";
 
   return {
     title: post.title,
@@ -125,7 +125,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       url,
       title: post.title,
       description: post.description,
-      siteName: "W88 Game",
+      siteName: "Pakget",
       locale: "en_PK",
       publishedTime: post.published,
       modifiedTime: post.modified,
@@ -157,8 +157,8 @@ export default async function BlogPostPage({ params }: Props) {
 
   const image = BLOG_IMAGES[post.slug as keyof typeof BLOG_IMAGES];
   const imageUrl = image
-    ? `https://w88game.com.pk${image.src}`
-    : "https://w88game.com.pk/feature/og-image.webp";
+    ? `https://pakgetapk.com.pk${image.src}`
+    : "https://pakgetapk.com.pk/feature/og-image.webp";
 
   const articleBody = post.sections
     .flatMap((section) => [
@@ -206,7 +206,7 @@ export default async function BlogPostPage({ params }: Props) {
           </ol>
         </nav>
 
-        <article className="mx-auto max-w-4xl rounded-2xl border border-gray-800 bg-[#1C1814] p-6 shadow-xl md:p-10">
+        <article className="mx-auto max-w-4xl rounded-2xl border border-gray-800 bg-[#0F1A2C] p-6 shadow-xl md:p-10">
           <header className="mb-8 border-b border-gray-700 pb-8">
             <p className="mb-3 text-sm font-semibold uppercase tracking-wide text-accent">
               {post.category}
@@ -216,11 +216,11 @@ export default async function BlogPostPage({ params }: Props) {
             </h1>
             <p className="mb-5 text-lg leading-8 text-gray-300">{post.summary}</p>
             <div className="flex flex-wrap gap-3 text-sm text-gray-400">
-              <time dateTime={post.published}>Published July 19, 2026</time>
+              <time dateTime={post.published}>Published {post.published}</time>
               <span aria-hidden="true">•</span>
               <span>{post.readTime}</span>
               <span aria-hidden="true">•</span>
-              <span>W88 Game Editorial</span>
+              <span>Pakget Editorial</span>
             </div>
           </header>
 
@@ -239,7 +239,7 @@ export default async function BlogPostPage({ params }: Props) {
           <div className="space-y-10">
             {post.sections.map((section) => (
               <section key={section.heading}>
-                <h2 className="mb-4 text-2xl font-bold text-[#FFC933] md:text-3xl">
+                <h2 className="mb-4 text-2xl font-bold text-[#2F80FF] md:text-3xl">
                   {section.heading}
                 </h2>
                 <div className="space-y-4">
@@ -267,12 +267,12 @@ export default async function BlogPostPage({ params }: Props) {
             ))}
           </div>
 
-          <aside className="mt-10 rounded-xl border border-yellow-500/40 bg-yellow-500/10 p-5">
+          <aside className="mt-10 rounded-xl border border-[#2F80FF]/40 bg-[#2F80FF]/10 p-5">
             <h2 className="mb-2 text-xl font-bold text-accent">
               Responsible-use reminder
             </h2>
             <p className="text-gray-300">
-              W88 Game includes real-money features and therefore carries a risk
+              Pakget includes real-money features and therefore carries a risk
               of financial loss. Use only money you can afford to lose, never
               share an OTP or wallet PIN, and stop if play is affecting your
               finances or wellbeing. Adults 18+ only.
@@ -281,8 +281,8 @@ export default async function BlogPostPage({ params }: Props) {
 
           <div className="mt-10 flex flex-wrap gap-4">
             <Link
-              href="/download-w88-game"
-              className="download-btn inline-flex items-center rounded-full border-2 border-[#FF8A45] px-6 py-3 font-bold text-white hover:bg-[#FF8A45]/10"
+              href="/download-pakget"
+              className="download-btn inline-flex items-center rounded-full border-2 border-[#3B9EFF] px-6 py-3 font-bold text-white hover:bg-[#3B9EFF]/10"
             >
               Download Guide
             </Link>
@@ -297,14 +297,14 @@ export default async function BlogPostPage({ params }: Props) {
 
         <section className="mx-auto mt-10 max-w-4xl">
           <h2 className="mb-5 text-2xl font-bold text-accent">
-            Related W88 Game guides
+            Related Pakget guides
           </h2>
           <div className="grid gap-5 md:grid-cols-2">
             {relatedPosts.map((related) => (
               <Link
                 key={related.slug}
                 href={`/blog/${related.slug}`}
-                className="rounded-xl border border-gray-700 bg-[#1C1814] p-5 transition hover:-translate-y-1 hover:border-accent"
+                className="rounded-xl border border-gray-700 bg-[#0F1A2C] p-5 transition hover:-translate-y-1 hover:border-accent"
               >
                 <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-accent">
                   {related.category}

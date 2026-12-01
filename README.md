@@ -1,6 +1,6 @@
-# W88 Game APK — w88game.com.pk
+# Pakget APK — pakgetapk.com.pk
 
-Next.js site cloned from the **cardrummyapp.com.pk** design system and page IA, rebranded for **W88 Game**.
+Next.js App Router site for **Pakget** (Pakistan APK download, deposit, withdraw, and PC emulator guides).
 
 ## Run
 
@@ -11,34 +11,26 @@ npm run dev
 npm run build && npm run start
 ```
 
-## Replace placeholder images
+## Public images
 
-Temporary placeholders are already in `public/`. Replace these files with your real assets (same filenames):
+Guide and page assets live in `public/`, including:
 
-### Required
-- `favicon.ico`
-- `w88-game.webp` (hero / main app image)
-- `w88-game-logo.webp`
-- `w88-game-screenshot1.webp` … `w88-game-screenshot8.webp` (portrait)
-- `w88-game-game-interface.webp`
-- `w88-game-games.webp`
-- `w88-game-earn-bonus.webp`
-- `w88-game-add-money.webp`
-- `w88-game-withdraw-money.webp`
-- `w88-game-refer-and-earn.webp`
-- `w88-game-recharge-rebate.webp`
-- `w88-game-bind-mail.webp`
-- `feature/og-image.webp` (1200×630)
-- `feature/og-image-square.webp`
-- `feature/twitter-card.webp`
+- `pakget-logo.webp`
+- `pakgetapk-game-regsiter.webp`, `pakgetapk-game-login.webp`
+- `pakgetapk-game-deposit_1.webp`, `pakgetapk-game-deposit-crypto.webp`
+- `pakgetapk-game-withdrawl.webp`, `pakgetapk-game-withdrawl_1.webp`
+- `pakgetapk-slide-aviator.webp`, `pakgetapk-slide-mystery-bonus.webp`
+- `pakgetapk-slide-recommendation-bonus.webp`, `pakgetapk-slide-redeem-code.webp`
+- `pakgetapk-slide-invite-friends.webp`
+- `feature/og-image.webp`
 
 ## Config
 
 `.env.local`:
+
 - `NEXT_PUBLIC_DOWNLOAD_URL` — real APK / offer link
 - `NEXT_PUBLIC_GSC_VERIFICATION` — Search Console (optional)
 
-## Pages (28 content URLs + API)
+## Key routes
 
-Mirrors cardrummyapp.com.pk:
-Home, Download, Deposit, Withdraw, PC Version, About, Contact, Privacy, Disclaimer, Blog index, and 20 blog posts.
+Home, Download (`/download-pakget`), Deposit, Withdraw, PC (`/pakget-for-pc`), About, Contact, Privacy, Disclaimer, Blog, and blog posts.

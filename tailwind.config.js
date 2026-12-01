@@ -8,12 +8,12 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        // W88 Game brand palette
-        primary: '#100E0C', // deep warm charcoal background
-        accent: '#FFC933', // vivid gold
-        card: '#1C1814', // elevated dark surface
-        cta: '#FF8A45', // peach-orange CTA border
-        'cta-icon': '#FF5C2B', // hot orange for download icon
+        // Pakget brand palette — blue icons/accents match the Android app UI
+        primary: '#07111F', // deep navy background
+        accent: '#2F80FF', // app blue
+        card: '#0F1A2C', // elevated dark navy surface
+        cta: '#3B9EFF', // bright CTA blue
+        'cta-icon': '#1E6FFF', // saturated icon blue
       },
     },
   },

@@ -24,49 +24,49 @@ export type BlogPost = {
 };
 
 /**
- * Blog topics selected from live SERP intent for "W88 Game" searches:
- * registration/login, bonuses/VIP/referral, and safety in Pakistan.
+ * Blog topics selected from live SERP intent for "Pakget" / "Pakget APK" searches:
+ * registration/login, bonuses/invite/redeem, JazzCash/EasyPaisa, and safety in Pakistan.
  * Irrelevant or off-brand posts were removed.
  */
 export const BLOG_POSTS: BlogPost[] = [
   {
-    slug: "w88-game-registration-login-guide",
-    title: "W88 Game Registration and Login Guide for Pakistan",
+    slug: "pakget-registration-login-guide",
+    title: "Pakget Registration and Login Guide for Pakistan",
     description:
-      "Learn how to register and log in to W88 Game with a Pakistani phone number, secure your account, and solve common OTP or password problems.",
+      "Learn how to register and log in to Pakget with a Pakistani phone number, secure your account, and solve common OTP or password problems.",
     category: "Account Guide",
     readTime: "7 min read",
-    published: "2026-11-24",
-    modified: "2026-11-24",
+    published: "2026-12-01",
+    modified: "2026-12-01",
     summary:
       "A practical account setup guide covering phone registration, password security, OTP checks, login recovery, and common mistakes.",
     internalLinks: [
-      { phrase: "main download page", href: "/download-w88-game" },
-      { phrase: "withdrawal review", href: "/withdraw-money-from-w88-game" },
-      { phrase: "wallet features", href: "/deposit-money-in-w88-game" },
+      { phrase: "main download page", href: "/download-pakget" },
+      { phrase: "withdrawal review", href: "/withdraw-money-from-pakget" },
+      { phrase: "wallet features", href: "/deposit-money-in-pakget" },
       {
         phrase: "start of account security",
-        href: "/blog/is-w88-game-safe-pakistan",
+        href: "/blog/is-pakget-safe-pakistan",
       },
     ],
     sections: [
       {
         heading: "What you need before registration",
         paragraphs: [
-          "W88 Game uses a phone-based account flow for Pakistani users. Before opening the registration screen, keep an active +92 mobile number nearby and make sure the phone can receive an SMS. Use a number you control because it may be needed later for verification, password recovery, or account security checks.",
-          "Install the current W88 Game APK before creating an account. An outdated or unofficial package can show a different form, fail to request an OTP, or expose your login details. The main download page on this website lists the version currently covered by our guides.",
+          "Pakget uses a phone-based account flow for Pakistani users. Before opening the registration screen, keep an active +92 mobile number nearby and make sure the phone can receive an SMS. Use a number you control because it may be needed later for verification, password recovery, or account security checks.",
+          "Install the current Pakget APK before creating an account. An outdated or unofficial package can show a different form, fail to request an OTP, or expose your login details. The main download page on this website lists the version currently covered by our guides.",
         ],
         bullets: [
           "An active Pakistani mobile number",
           "A stable mobile-data or Wi-Fi connection",
           "A unique password that you do not use elsewhere",
-          "The current W88 Game APK from a source you trust",
+          "The current Pakget APK from a source you trust",
         ],
       },
       {
-        heading: "How to register a W88 Game account",
+        heading: "How to register a Pakget account",
         paragraphs: [
-          "Open W88 Game and choose Register or Join. Select phone-number registration if the app displays more than one method, enter your number with the correct Pakistan country code, and create a strong password. If an invitation code is optional, enter one only when it belongs to a person you know; do not accept unknown codes that promise guaranteed rewards.",
+          "Open Pakget and choose Register or Join. Select phone-number registration if the app displays more than one method, enter your number with the correct Pakistan country code, and create a strong password. If an invitation code is optional, enter one only when it belongs to a person you know; do not accept unknown codes that promise guaranteed rewards.",
           "Request the verification code and enter it before it expires. Read every field once more before submitting the form. A wrong digit in the phone number can prevent recovery later even if the initial screen appears to continue.",
         ],
         bullets: [
@@ -81,7 +81,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "How to log in safely",
         paragraphs: [
           "Return to the Login screen and use the same phone number and password entered during registration. Avoid saving the password on a shared phone. If the app offers a device or security center, review unknown sessions and remove devices you no longer use.",
-          "A legitimate support agent should not ask for your password or one-time code. Treat any message requesting an OTP as suspicious, even when the sender uses the W88 Game name or logo.",
+          "A legitimate support agent should not ask for your password or one-time code. Treat any message requesting an OTP as suspicious, even when the sender uses the Pakget name or logo.",
         ],
       },
       {
@@ -107,46 +107,46 @@ export const BLOG_POSTS: BlogPost[] = [
       },
     ],
     relatedSlugs: [
-      "w88-game-bonuses-vip-referral-guide",
-      "is-w88-game-safe-pakistan",
-      "w88-game-jazzcash-easypaisa-guide",
+      "pakget-bonuses-invite-redeem-guide",
+      "is-pakget-safe-pakistan",
+      "pakget-jazzcash-easypaisa-guide",
     ],
   },
   {
-    slug: "w88-game-bonuses-vip-referral-guide",
-    title: "W88 Game Bonuses, VIP Levels and Referral Guide",
+    slug: "pakget-bonuses-invite-redeem-guide",
+    title: "Pakget Bonuses, Invite Rewards and Redeem Code Guide",
     description:
-      "Understand W88 Game welcome bonuses, VIP levels, referral rewards, eligibility rules, wagering conditions, and the checks to make before claiming an offer.",
+      "Understand Pakget mystery bonuses, recommendation rewards, redeem codes, invite earnings, eligibility rules, and the checks to make before claiming an offer.",
     category: "Bonus Guide",
     readTime: "8 min read",
-    published: "2026-11-24",
-    modified: "2026-11-24",
+    published: "2026-12-01",
+    modified: "2026-12-01",
     summary:
-      "An original guide to evaluating welcome offers, VIP progress, invitation rewards, and withdrawal conditions without relying on promotional claims.",
+      "An original guide to evaluating mystery offers, recommendation bonuses, redeem codes, and referral rewards without relying on promotional claims.",
     internalLinks: [
-      { phrase: "qualifying deposit", href: "/deposit-money-in-w88-game" },
-      { phrase: "withdrawal condition", href: "/withdraw-money-from-w88-game" },
+      { phrase: "qualifying deposit", href: "/deposit-money-in-pakget" },
+      { phrase: "withdrawal condition", href: "/withdraw-money-from-pakget" },
       {
         phrase: "new person registers",
-        href: "/blog/w88-game-registration-login-guide",
+        href: "/blog/pakget-registration-login-guide",
       },
       {
         phrase: "real-money gaming risk",
-        href: "/blog/is-w88-game-safe-pakistan",
+        href: "/blog/is-pakget-safe-pakistan",
       },
     ],
     sections: [
       {
-        heading: "How W88 Game promotions are organized",
+        heading: "How Pakget promotions are organized",
         paragraphs: [
-          "The live W88 Game interface promotes welcome matches, daily bonuses, VIP benefits, lucky-draw style offers, and invitation rewards. The exact amount and eligibility can change by account, campaign, or date. Treat the Promotions and VIP pages inside the app as the current source of terms rather than relying on an old percentage quoted elsewhere.",
+          "The live Pakget interface promotes mystery bonuses, recommendation rewards, redeem-code campaigns, and invitation rewards. The exact amount and eligibility can change by account, campaign, or date. Treat the Promotions and Invite pages inside the app as the current source of terms rather than relying on an old percentage quoted elsewhere.",
           "A displayed bonus is not the same as withdrawable cash. Some offers may require a qualifying deposit, activity level, turnover, or claim window. Open the details before accepting so you understand how the reward moves from a promotional balance to an eligible balance.",
         ],
       },
       {
-        heading: "Welcome and deposit offers",
+        heading: "Mystery and recommendation offers",
         paragraphs: [
-          "Welcome and daily promotions are usually designed to encourage first deposits and regular account activity. Check the claim period, minimum action, expiry time, and whether the reward applies automatically. Missing one requirement can leave a reward locked even when it appears in the account.",
+          "Mystery and recommendation promotions are usually designed to encourage first deposits and regular account activity. Check the claim period, minimum action, expiry time, and whether the reward applies automatically. Missing one requirement can leave a reward locked even when it appears in the account.",
           "For deposit-linked offers, compare the bonus value with the conditions attached to it. A larger headline number can come with a larger turnover requirement. Choose an offer because its rules fit your budget, not because the banner uses the biggest percentage.",
         ],
         bullets: [
@@ -158,20 +158,20 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       {
-        heading: "How VIP levels work",
+        heading: "How redeem codes work",
         paragraphs: [
-          "The VIP area shows progress and member benefits tied to account activity. Higher levels may unlock level-up rewards or additional privileges, but the app should display the requirement for each stage. Do not deposit simply to reach a level if that amount exceeds your planned entertainment budget.",
-          "Before pursuing VIP status, calculate the real cost of the required activity and compare it with the benefit. A small reward does not offset uncontrolled spending. VIP should be treated as an optional feature, not as a promise of profit.",
+          "Redeem-code screens let you enter a valid campaign code when one is active. Codes can expire, apply only to new accounts, or require a deposit before unlocking. Never pay a stranger for a “guaranteed” code, and never share your OTP to receive one.",
+          "If a code fails, screenshot the error, confirm you are on the latest APK, and try again only after reading the campaign notice. Duplicate or already-used codes will not credit twice.",
         ],
       },
       {
         heading: "Referral and invitation rewards",
         paragraphs: [
-          "W88 Game includes invitation features that may reward an existing user when a new person registers through a code or link and completes qualifying activity. Share a code only with adults who understand real-money gaming risk. Avoid describing the program as guaranteed income.",
+          "Pakget includes invitation features that may reward an existing user when a new person registers through a code or link and completes qualifying activity. Share a code only with adults who understand real-money gaming risk. Avoid describing the program as guaranteed income.",
           "Check whether the invited account must verify a phone number, make a qualifying deposit, or meet activity requirements. Self-referrals, duplicate devices, or misleading promotion can lead to rejected rewards or account review.",
         ],
         bullets: [
-          "Use the invitation code generated inside your own account",
+          "Use the invitation link generated inside your own account",
           "Explain conditions clearly to the invited user",
           "Do not create duplicate or fake accounts",
           "Track referral status inside the app",
@@ -187,30 +187,30 @@ export const BLOG_POSTS: BlogPost[] = [
       },
     ],
     relatedSlugs: [
-      "w88-game-registration-login-guide",
-      "is-w88-game-safe-pakistan",
-      "w88-game-jazzcash-easypaisa-guide",
+      "pakget-registration-login-guide",
+      "is-pakget-safe-pakistan",
+      "pakget-jazzcash-easypaisa-guide",
     ],
   },
   {
-    slug: "is-w88-game-safe-pakistan",
-    title: "Is W88 Game Safe in Pakistan? Checks and Risk Guide",
+    slug: "is-pakget-safe-pakistan",
+    title: "Is Pakget Safe in Pakistan? Checks and Risk Guide",
     description:
-      "Review practical W88 Game safety checks for Pakistan: APK source, permissions, account security, payment records, legal uncertainty, and responsible play.",
+      "Review practical Pakget safety checks for Pakistan: APK source, permissions, account security, payment records, legal uncertainty, and responsible play.",
     category: "Safety Guide",
     readTime: "9 min read",
-    published: "2026-11-24",
-    modified: "2026-11-24",
+    published: "2026-12-01",
+    modified: "2026-12-01",
     summary:
       "A balanced risk guide that helps Pakistani users verify the APK, protect accounts and payments, spot warning signs, and play responsibly.",
     internalLinks: [
-      { phrase: "download location matters", href: "/download-w88-game" },
+      { phrase: "download location matters", href: "/download-pakget" },
       {
         phrase: "unique password",
-        href: "/blog/w88-game-registration-login-guide",
+        href: "/blog/pakget-registration-login-guide",
       },
-      { phrase: "deposit details", href: "/deposit-money-in-w88-game" },
-      { phrase: "withdrawal records", href: "/withdraw-money-from-w88-game" },
+      { phrase: "deposit details", href: "/deposit-money-in-pakget" },
+      { phrase: "withdrawal records", href: "/withdraw-money-from-pakget" },
     ],
     sections: [
       {
@@ -228,7 +228,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       {
-        heading: "Protect your W88 Game account",
+        heading: "Protect your Pakget account",
         paragraphs: [
           "Use a unique password and keep every SMS code private. Someone with your phone number and OTP may be able to access the account or alter security settings. Do not share your screen while entering passwords, wallet PINs, or verification codes.",
           "Review login devices and transaction records regularly. If the app reports an unfamiliar login, change the password and contact support through the channel shown inside the signed-in interface.",
@@ -270,50 +270,50 @@ export const BLOG_POSTS: BlogPost[] = [
       },
     ],
     relatedSlugs: [
-      "w88-game-registration-login-guide",
-      "w88-game-bonuses-vip-referral-guide",
-      "w88-game-jazzcash-easypaisa-guide",
+      "pakget-registration-login-guide",
+      "pakget-bonuses-invite-redeem-guide",
+      "pakget-jazzcash-easypaisa-guide",
     ],
   },
   {
-    slug: "w88-game-jazzcash-easypaisa-guide",
-    title: "W88 Game JazzCash and EasyPaisa Deposit & Withdraw Guide",
+    slug: "pakget-jazzcash-easypaisa-guide",
+    title: "Pakget JazzCash and EasyPaisa Deposit & Withdraw Guide",
     description:
-      "Step-by-step W88 Game wallet guide for Pakistan: JazzCash and EasyPaisa deposits, withdrawals, failed credits, and how to keep payment details safe.",
+      "Step-by-step Pakget wallet guide for Pakistan: JazzCash and EasyPaisa deposits, crypto options, withdrawals, failed credits, and how to keep payment details safe.",
     category: "Payment Guide",
     readTime: "8 min read",
-    published: "2026-11-24",
-    modified: "2026-11-24",
+    published: "2026-12-01",
+    modified: "2026-12-01",
     summary:
-      "A Pakistan-focused wallet guide covering JazzCash, EasyPaisa, deposit timing, cash-out checks, and common payment mistakes.",
+      "A Pakistan-focused wallet guide covering JazzCash, EasyPaisa, crypto deposits, cash-out checks, and common payment mistakes.",
     internalLinks: [
-      { phrase: "full deposit page", href: "/deposit-money-in-w88-game" },
-      { phrase: "withdrawal guide", href: "/withdraw-money-from-w88-game" },
+      { phrase: "full deposit page", href: "/deposit-money-in-pakget" },
+      { phrase: "withdrawal guide", href: "/withdraw-money-from-pakget" },
       {
         phrase: "account login steps",
-        href: "/blog/w88-game-registration-login-guide",
+        href: "/blog/pakget-registration-login-guide",
       },
       {
         phrase: "payment safety checks",
-        href: "/blog/is-w88-game-safe-pakistan",
+        href: "/blog/is-pakget-safe-pakistan",
       },
     ],
     sections: [
       {
-        heading: "Why local wallets matter on W88 Game",
+        heading: "Why local wallets matter on Pakget",
         paragraphs: [
-          "Pakistani players searching for W88 Game almost always ask whether JazzCash and EasyPaisa work. Those wallets are already installed on millions of phones, so deposits feel familiar and withdrawals land where users check balances every day. A platform that only lists foreign cards or crypto leaves a clear content gap for local search intent.",
-          "Before you move money, confirm you are logged into your own W88 Game account and that the deposit panel was generated inside the app. Never send funds to a personal JazzCash number shared in a Facebook group or WhatsApp broadcast.",
+          "Pakistani players searching for Pakget almost always ask whether JazzCash and EasyPaisa work. Those wallets are already installed on millions of phones, so deposits feel familiar and withdrawals land where users check balances every day. A platform that only lists foreign cards leaves a clear content gap for local search intent.",
+          "Before you move money, confirm you are logged into your own Pakget account and that the deposit panel was generated inside the app. Never send funds to a personal JazzCash number shared in a Facebook group or WhatsApp broadcast.",
         ],
       },
       {
         heading: "How to deposit with JazzCash",
         paragraphs: [
-          "Open Wallet or Deposit, choose JazzCash, and enter an amount inside the allowed range. Follow the on-screen transfer steps in your JazzCash app and confirm with your MPIN. Wait for the W88 Game balance to refresh before you open a table.",
+          "Open Wallet or Deposit, choose JazzCash, and enter an amount inside the allowed range. Follow the on-screen transfer steps in your JazzCash app and confirm with your MPIN. Wait for the Pakget balance to refresh before you open a round.",
           "If JazzCash shows a successful transfer but the game balance does not update, keep the transaction ID, wait a few minutes, then contact in-app support with that reference. Do not send a second deposit until the first one is resolved.",
         ],
         bullets: [
-          "Use the JazzCash channel listed inside W88 Game",
+          "Use the JazzCash channel listed inside Pakget",
           "Match the payer number to your registered details when asked",
           "Start with a small test amount on the first deposit",
           "Save the JazzCash transaction ID",
@@ -328,9 +328,16 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       {
+        heading: "Crypto and alternate deposit routes",
+        paragraphs: [
+          "Some Pakget screens also show crypto or online wallet channels. These help when JazzCash or EasyPaisa is busy, but they still require you to copy receiver details only from the signed-in deposit panel. Confirm network fees and minimum amounts before sending.",
+          "Treat crypto deposits with the same caution as local wallets: start small, save the transaction hash, and wait for confirmation before playing.",
+        ],
+      },
+      {
         heading: "Withdrawing to JazzCash or EasyPaisa",
         paragraphs: [
-          "Open Withdraw, bind your wallet if it is not already saved, and enter an amount within the shown limits. The name on the JazzCash or EasyPaisa wallet should match the W88 Game account profile. Mismatched names are a common reason first cash-outs are held for review.",
+          "Open Withdraw, bind your wallet if it is not already saved, and enter an amount within the shown limits. The name on the JazzCash or EasyPaisa wallet should match the Pakget account profile. Mismatched names are a common reason first cash-outs are held for review.",
           "Complete any identity or phone checks requested by the app before submitting a large withdrawal. A small test cash-out confirms that details are correct and that the payout rail is working for your account.",
         ],
         bullets: [
@@ -344,15 +351,15 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "Common payment mistakes to avoid",
         paragraphs: [
-          "Do not pay a stranger who claims they can unlock a stuck withdrawal. Do not share your JazzCash PIN, EasyPaisa PIN, or W88 Game OTP. Do not deposit through a screenshot of account numbers that did not appear in your own deposit panel.",
+          "Do not pay a stranger who claims they can unlock a stuck withdrawal. Do not share your JazzCash PIN, EasyPaisa PIN, or Pakget OTP. Do not deposit through a screenshot of account numbers that did not appear in your own deposit panel.",
           "Treat bonuses linked to deposits as optional. Read wagering rules on the full deposit page and the withdrawal guide before you top up only to chase a banner percentage.",
         ],
       },
     ],
     relatedSlugs: [
-      "w88-game-registration-login-guide",
-      "w88-game-bonuses-vip-referral-guide",
-      "is-w88-game-safe-pakistan",
+      "pakget-registration-login-guide",
+      "pakget-bonuses-invite-redeem-guide",
+      "is-pakget-safe-pakistan",
     ],
   },
 ];

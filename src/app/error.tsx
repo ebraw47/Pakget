@@ -14,7 +14,7 @@ export default function Error({
       </p>
       <button
         onClick={reset}
-        className="bg-transparent hover:bg-[#FF8A45]/10 text-white font-bold py-3 px-6 rounded-full inline-flex items-center transition-all shadow-lg hover:shadow-xl border-2 border-[#FF8A45]"
+        className="bg-transparent hover:bg-[#3B9EFF]/10 text-white font-bold py-3 px-6 rounded-full inline-flex items-center transition-all shadow-lg hover:shadow-xl border-2 border-[#3B9EFF]"
       >
         Try again
       </button>

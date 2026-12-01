@@ -19,7 +19,7 @@ export default function DesktopScreenshot({
 }: DesktopScreenshotProps) {
   return (
     <figure className="mx-auto w-full max-w-2xl">
-      <div className="rounded-[1.4rem] border-[10px] border-[#2A2420] bg-[#090807] p-2 shadow-[0_28px_70px_rgba(0,0,0,0.55)] ring-1 ring-[#FFC933]/35">
+      <div className="rounded-[1.4rem] border-[10px] border-[#2A2420] bg-[#090807] p-2 shadow-[0_28px_70px_rgba(0,0,0,0.55)] ring-1 ring-[#2F80FF]/35">
         <div className="relative mx-auto aspect-video max-h-[390px] overflow-hidden rounded-lg bg-black">
           <Image
             src={src}

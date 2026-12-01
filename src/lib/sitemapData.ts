@@ -1,7 +1,7 @@
 import { BLOG_POSTS } from "@/content/blog-posts";
 
-export const SITE_URL = "https://w88game.com.pk";
-const LAST_MODIFIED = "2026-11-24";
+export const SITE_URL = "https://pakgetapk.com.pk";
+const LAST_MODIFIED = "2026-12-01";
 
 export type SitemapImage = {
   path: string;
@@ -25,107 +25,91 @@ const corePages: SitemapPage[] = [
     priority: 1,
     images: [
       {
-        path: "/w88-game-logo.webp",
-        title: "W88 Game official logo",
-        caption: "Official W88 Game gold logo for Pakistan APK guide",
+        path: "/pakget-logo.webp",
+        title: "Pakget official brand artwork",
+        caption: "Official Pakget brand artwork for Pakistan APK guide",
       },
       {
-        path: "/w88game-hero-cover.webp",
-        title: "W88 Game hero cover",
-        caption: "Full-bleed W88 Game hero background cover artwork",
+        path: "/pakgetapk-game-regsiter.webp",
+        title: "Pakget registration screen",
+        caption: "Pakget Android registration screen for mobile signup",
       },
       {
-        path: "/W88-GAME-PAKISTAN-GUIDE.webp",
-        title: "W88 Game Pakistan guide",
-        caption: "Official W88 Game Pakistan APK guide banner",
+        path: "/pakgetapk-game-login.webp",
+        title: "Pakget login screen",
+        caption: "Pakget login screen for returning Pakistani users",
       },
       {
-        path: "/w88-game-guide.webp",
-        title: "W88 Game brand guide",
-        caption: "W88 Game brand artwork for Pakistan players",
+        path: "/pakgetapk-slide-mystery-bonus.webp",
+        title: "Pakget mystery bonus promo",
+        caption: "Mystery bonus banner for Pakgetapk.com.pk campaigns",
       },
       {
-        path: "/w88-game-100-welcome-bonus-promo.jpg",
-        title: "W88 Game 100% Welcome Bonus promo",
-        caption: "100% Welcome Bonus creative with USDT freebet and cash rebate",
+        path: "/pakgetapk-slide-invite-friends.webp",
+        title: "Pakget invite friends promo",
+        caption: "Invite friends banner for Pakgetapk.com.pk referral rewards",
       },
       {
-        path: "/w88-game-new-member-50000-bonus-promo.jpg",
-        title: "W88 Game New Member RS 50,000 bonus promo",
-        caption:
-          "New Member 100% Bonus creative highlighting up to RS 50,000 for Pakistan",
+        path: "/pakgetapk-game-deposit_1.webp",
+        title: "Pakget deposit screen",
+        caption: "Pakget deposit screen with local wallet options",
       },
       {
-        path: "/W88-GAME-PAKISTAN-studio.webp",
-        title: "W88 Game live studio",
-        caption: "W88 Game Pakistan live studio experience",
-      },
-      {
-        path: "/W88-GAME-PAKISTAN-GUIDE-chest-frenzy.webp",
-        title: "W88 Game Chest Frenzy",
-        caption: "Chest Frenzy slot title on W88 Game",
-      },
-      {
-        path: "/W88-GAME-PAKISTAN-GUIDE-heart-of-atlantis.webp",
-        title: "W88 Game Heart of Atlantis",
-        caption: "Heart of Atlantis slot title on W88 Game",
-      },
-      {
-        path: "/W88-GAME-PAKISTAN-GUIDEw88-PRDEPL26.webp",
-        title: "W88 Game promotions",
-        caption: "W88 Game Pakistan promotion and deposit offer art",
+        path: "/pakgetapk-game-withdrawl.webp",
+        title: "Pakget withdraw screen",
+        caption: "Pakget withdrawal screen for JazzCash and EasyPaisa",
       },
     ],
   },
   {
-    path: "/download-w88-game",
+    path: "/download-pakget",
     lastModified: LAST_MODIFIED,
     changeFrequency: "weekly",
     priority: 0.9,
     images: [
       {
-        path: "/W88-GAME-PAKISTAN-GUIDE.webp",
-        title: "Download W88 Game APK",
-        caption: "W88 Game Pakistan guide used on the download page",
+        path: "/pakgetapk-game-regsiter.webp",
+        title: "Download Pakget APK",
+        caption: "Pakget registration artwork used on the download page",
       },
     ],
   },
   {
-    path: "/deposit-money-in-w88-game",
+    path: "/deposit-money-in-pakget",
     lastModified: LAST_MODIFIED,
     changeFrequency: "weekly",
     priority: 0.9,
     images: [
       {
-        path: "/W88-GAME-PAKISTAN-GUIDEw88-PRDEPL26.webp",
-        title: "Deposit money in W88 Game",
-        caption: "W88 Game deposit and promotion artwork",
+        path: "/pakgetapk-game-deposit_1.webp",
+        title: "Deposit money in Pakget",
+        caption: "Pakget deposit and wallet artwork",
       },
     ],
   },
   {
-    path: "/withdraw-money-from-w88-game",
+    path: "/withdraw-money-from-pakget",
     lastModified: LAST_MODIFIED,
     changeFrequency: "weekly",
     priority: 0.9,
     images: [
       {
-        path: "/w88-game-guide.webp",
-        title: "Withdraw money from W88 Game",
-        caption: "W88 Game brand guide used on the withdrawal page",
+        path: "/pakgetapk-game-withdrawl.webp",
+        title: "Withdraw money from Pakget",
+        caption: "Pakget withdrawal artwork for cash-out guides",
       },
     ],
   },
   {
-    path: "/w88-game-for-pc",
+    path: "/pakget-for-pc",
     lastModified: LAST_MODIFIED,
     changeFrequency: "weekly",
     priority: 0.8,
     images: [
       {
-        path: "/W88-GAME-PAKISTAN-studio.webp",
-        title: "W88 Game for PC",
-        caption: "W88 Game studio lobby for PC emulator play",
+        path: "/pakgetapk-slide-aviator.webp",
+        title: "Pakget for PC",
+        caption: "Pakgetapk.com.pk Aviator banner for PC emulator play",
       },
     ],
   },
@@ -136,9 +120,9 @@ const corePages: SitemapPage[] = [
     priority: 0.7,
     images: [
       {
-        path: "/w88-game-guide.webp",
-        title: "About the W88 Game APK guide",
-        caption: "W88 Game brand artwork used by the independent APK guide",
+        path: "/pakget-logo.webp",
+        title: "About the Pakget APK guide",
+        caption: "Pakget brand artwork used by the independent APK guide",
       },
     ],
   },
@@ -169,32 +153,32 @@ const corePages: SitemapPage[] = [
 ];
 
 const blogImages: Record<string, SitemapImage[]> = {
-  "w88-game-registration-login-guide": [
+  "pakget-registration-login-guide": [
     {
-      path: "/w88-game-guide.webp",
-      title: "W88 Game registration and login",
-      caption: "W88 Game brand guide used for account and login articles",
+      path: "/pakgetapk-game-login.webp",
+      title: "Pakget registration and login",
+      caption: "Pakget login screen used for account and login articles",
     },
   ],
-  "w88-game-bonuses-vip-referral-guide": [
+  "pakget-bonuses-invite-redeem-guide": [
     {
-      path: "/W88-GAME-PAKISTAN-GUIDEw88-PRDEPL26.webp",
-      title: "W88 Game bonuses and referral rewards",
-      caption: "W88 Game promotion artwork for bonus and VIP guides",
+      path: "/pakgetapk-slide-mystery-bonus.webp",
+      title: "Pakget bonuses and invite rewards",
+      caption: "Pakgetapk.com.pk mystery bonus banner for bonus and referral guides",
     },
   ],
-  "is-w88-game-safe-pakistan": [
+  "is-pakget-safe-pakistan": [
     {
-      path: "/W88-GAME-PAKISTAN-GUIDE.webp",
-      title: "W88 Game safety checks",
-      caption: "W88 Game Pakistan guide used when reviewing safety topics",
+      path: "/pakgetapk-game-regsiter.webp",
+      title: "Pakget safety checks",
+      caption: "Pakget registration artwork used when reviewing safety topics",
     },
   ],
-  "w88-game-jazzcash-easypaisa-guide": [
+  "pakget-jazzcash-easypaisa-guide": [
     {
-      path: "/W88-GAME-PAKISTAN-GUIDEw88-PRDEPL26.webp",
-      title: "W88 Game JazzCash and EasyPaisa",
-      caption: "W88 Game deposit artwork for JazzCash and EasyPaisa guide",
+      path: "/pakgetapk-game-deposit_1.webp",
+      title: "Pakget JazzCash and EasyPaisa",
+      caption: "Pakget deposit artwork for JazzCash and EasyPaisa guide",
     },
   ],
 };

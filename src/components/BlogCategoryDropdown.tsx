@@ -7,9 +7,10 @@ const BlogCategoryDropdown = () => {
   const [isOpen, setIsOpen] = useState(false);
   
   const categories = [
-    { name: 'Account & Login', href: '/blog/w88-game-registration-login-guide' },
-    { name: 'Bonuses & VIP', href: '/blog/w88-game-bonuses-vip-referral-guide' },
-    { name: 'Safety', href: '/blog/is-w88-game-safe-pakistan' },
+    { name: 'Account & Login', href: '/blog/pakget-registration-login-guide' },
+    { name: 'Bonuses & Invite', href: '/blog/pakget-bonuses-invite-redeem-guide' },
+    { name: 'Safety', href: '/blog/is-pakget-safe-pakistan' },
+    { name: 'Payments', href: '/blog/pakget-jazzcash-easypaisa-guide' },
   ];
 
   return (
@@ -51,4 +52,4 @@ const BlogCategoryDropdown = () => {
   );
 };
 
-export default BlogCategoryDropdown; 
+export default BlogCategoryDropdown;

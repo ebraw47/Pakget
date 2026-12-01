@@ -5,7 +5,7 @@ const nextConfig: NextConfig = {
   compress: true,
   images: {
     formats: ["image/webp"],
-    qualities: [75, 80, 85, 90, 100],
+    qualities: [75, 80, 85, 90, 95, 100],
   },
 };
 

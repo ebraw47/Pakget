@@ -19,7 +19,7 @@ type NavSection = {
 };
 
 const ChevronRight = () => (
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" className="w-4 h-4 text-gray-600" aria-hidden="true">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" className="w-4 h-4 text-[#2F80FF]" aria-hidden="true">
     <path fillRule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clipRule="evenodd" />
   </svg>
 );
@@ -38,7 +38,7 @@ const navSections: NavSection[] = [
         ),
       },
       {
-        href: '/download-w88-game',
+        href: '/download-pakget',
         label: 'Download',
         icon: (
           <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-5 h-5">
@@ -52,7 +52,7 @@ const navSections: NavSection[] = [
     title: 'GUIDES',
     items: [
       {
-        href: '/deposit-money-in-w88-game',
+        href: '/deposit-money-in-pakget',
         label: 'Deposit Guide',
         icon: (
           <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-5 h-5">
@@ -61,7 +61,7 @@ const navSections: NavSection[] = [
         ),
       },
       {
-        href: '/withdraw-money-from-w88-game',
+        href: '/withdraw-money-from-pakget',
         label: 'Withdraw Guide',
         icon: (
           <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-5 h-5">
@@ -70,7 +70,7 @@ const navSections: NavSection[] = [
         ),
       },
       {
-        href: '/w88-game-for-pc',
+        href: '/pakget-for-pc',
         label: 'PC Version',
         icon: (
           <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-5 h-5">
@@ -183,18 +183,20 @@ export default function MobileNavigation() {
         <div className="fixed inset-0 z-50 flex flex-col bg-[#0d0d0d]">
           {/* Header */}
           <div className="flex justify-between items-center px-5 py-4 border-b border-gray-800/80">
-            <Link href="/" className="flex items-center gap-3" onClick={closeMenu}>
-              <div className="relative w-9 h-9 flex-shrink-0 rounded-lg overflow-hidden">
-                <Image
-                  src="/w88-game-logo.webp"
-                  alt="W88 Game Logo"
-                  fill
-                  sizes="36px"
-                  className="object-contain bg-black"
-                  priority
-                />
-              </div>
-              <span className="text-white text-lg font-bold tracking-tight">W88 Game</span>
+            <Link
+              href="/"
+              className="flex items-center min-w-0 flex-1 mr-3"
+              onClick={closeMenu}
+            >
+              <Image
+                src="/pakget-header-logo.webp"
+                alt="PakGetAPK.com.pk"
+                width={990}
+                height={121}
+                className="h-5 w-auto max-w-[min(60vw,170px)] object-contain object-left"
+                priority
+                sizes="170px"
+              />
             </Link>
             <button
               onClick={closeMenu}
@@ -216,7 +218,7 @@ export default function MobileNavigation() {
 
           {/* Nav sections */}
           <div className="relative flex-1 overflow-y-auto">
-            <div className="absolute right-0 top-0 bottom-0 w-1 bg-[#0BA5E9]" aria-hidden="true" />
+            <div className="absolute right-0 top-0 bottom-0 w-1 bg-[#2F80FF]" aria-hidden="true" />
 
             <nav className="px-5 py-2 pb-6">
               {navSections.map((section) => (
@@ -240,8 +242,8 @@ export default function MobileNavigation() {
                         >
                           <span className={`transition-colors flex-shrink-0 ${
                             active
-                              ? 'text-accent'
-                              : 'text-gray-400 group-hover:text-accent'
+                              ? 'text-[#2F80FF]'
+                              : 'text-[#3B9EFF] group-hover:text-[#2F80FF]'
                           }`}>
                             {item.icon}
                           </span>
@@ -264,18 +266,18 @@ export default function MobileNavigation() {
               target="_blank"
               rel="noopener noreferrer"
               onClick={closeMenu}
-              aria-label="Download W88 Game app for Android"
-              className="download-btn inline-flex items-center px-8 py-4 text-white font-semibold text-lg rounded-full border-2 border-[#0BA5E9] bg-transparent hover:bg-[#0BA5E9]/10 transition-all group"
+              aria-label="Download Pakget app for Android"
+              className="download-btn inline-flex items-center px-8 py-4 text-white font-semibold text-lg rounded-full border-2 border-[#2F80FF] bg-transparent hover:bg-[#2F80FF]/10 transition-all group"
             >
               <span>DOWNLOAD NOW</span>
-              <div className="download-icon ml-3 bg-[#FF5C2B] rounded-full p-2 group-hover:scale-110 transition-transform">
+              <div className="download-icon ml-3 bg-[#1E6FFF] rounded-full p-2 group-hover:scale-110 transition-transform">
                 <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
                 </svg>
               </div>
             </a>
             <p className="text-center text-gray-500 text-xs mt-3">
-              14MB · Android 6.0+ · V2.1 (2026 Update)
+              ~12MB · Android 5.0+ · 2026 Update
             </p>
           </div>
         </div>

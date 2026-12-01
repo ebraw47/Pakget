@@ -7,16 +7,16 @@ export default function Footer() {
       <div className="container mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div>
-            <h2 className="text-xl font-bold text-accent mb-4">W88 Game</h2>
+            <h2 className="text-xl font-bold text-accent mb-4">Pakget</h2>
             <p className="text-sm text-gray-300 mb-4">
-              W88 Game is Pakistan&apos;s go-to APK guide for slots, live casino, sports and fishing. Earn and withdraw with JazzCash &amp; EasyPaisa payments.
+              Pakget is Pakistan&apos;s go-to APK guide for Aviator, hot games and wallet play. Deposit and withdraw with JazzCash, EasyPaisa and crypto options.
             </p>
             <div className="flex space-x-4">
               <a
                 href={FACEBOOK_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="W88 Game on Facebook"
+                aria-label="Pakget on Facebook"
               >
                 <svg
                   className="w-5 h-5 text-gray-400 hover:text-accent transition-colors"
@@ -38,12 +38,12 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/download-w88-game" className="text-gray-300 hover:text-accent transition-colors">
+                <Link href="/download-pakget" className="text-gray-300 hover:text-accent transition-colors">
                   Download
                 </Link>
               </li>
               <li>
-                <Link href="/w88-game-for-pc" className="text-gray-300 hover:text-accent transition-colors">
+                <Link href="/pakget-for-pc" className="text-gray-300 hover:text-accent transition-colors">
                   PC Version
                 </Link>
               </li>
@@ -69,22 +69,22 @@ export default function Footer() {
             <h2 className="text-lg font-semibold mb-4 text-accent">Resources</h2>
             <ul className="space-y-2 text-sm">
               <li>
-                <Link href="/deposit-money-in-w88-game" className="text-gray-300 hover:text-accent transition-colors">
+                <Link href="/deposit-money-in-pakget" className="text-gray-300 hover:text-accent transition-colors">
                   Deposit Guide
                 </Link>
               </li>
               <li>
-                <Link href="/withdraw-money-from-w88-game" className="text-gray-300 hover:text-accent transition-colors">
+                <Link href="/withdraw-money-from-pakget" className="text-gray-300 hover:text-accent transition-colors">
                   Withdraw Guide
                 </Link>
               </li>
               <li>
-                <Link href="/blog/w88-game-registration-login-guide" className="text-gray-300 hover:text-accent transition-colors">
+                <Link href="/blog/pakget-registration-login-guide" className="text-gray-300 hover:text-accent transition-colors">
                   Account &amp; Login
                 </Link>
               </li>
               <li>
-                <Link href="/blog/is-w88-game-safe-pakistan" className="text-gray-300 hover:text-accent transition-colors">
+                <Link href="/blog/is-pakget-safe-pakistan" className="text-gray-300 hover:text-accent transition-colors">
                   Safety Guide
                 </Link>
               </li>
@@ -104,17 +104,17 @@ export default function Footer() {
           <div>
             <h2 className="text-lg font-semibold mb-4 text-accent">Download App</h2>
             <p className="text-sm text-gray-300 mb-4">
-              Download W88 Game to enjoy slots, live casino and sports action with real wallet play on your Android device.
+              Download Pakget to enjoy Aviator, hot games and real wallet play on your Android device.
             </p>
             <a
               href={DOWNLOAD_URL}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Download W88 Game app for Android"
-              className="download-btn bg-transparent hover:bg-[#FF8A45]/10 text-white font-bold py-3 px-6 rounded-full inline-flex items-center transition-all shadow-lg hover:shadow-xl border-2 border-[#FF8A45]"
+              aria-label="Download Pakget app for Android"
+              className="download-btn bg-transparent hover:bg-[#3B9EFF]/10 text-white font-bold py-3 px-6 rounded-full inline-flex items-center transition-all shadow-lg hover:shadow-xl border-2 border-[#3B9EFF]"
             >
               <span>DOWNLOAD NOW</span>
-              <div className="download-icon ml-2 bg-[#FF5C2B] rounded-full p-2">
+              <div className="download-icon ml-2 bg-[#1E6FFF] rounded-full p-2">
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
                 </svg>
@@ -124,7 +124,7 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-gray-800 mt-8 pt-4 pb-3 text-center text-sm text-gray-400">
-          <p className="mb-0">© 2026 W88 Game. All rights reserved. | <Link href="/" className="hover:text-accent">w88game.com.pk</Link></p>
+          <p className="mb-0">© 2026 Pakget. All rights reserved. | <Link href="/" className="hover:text-accent">pakgetapk.com.pk</Link></p>
         </div>
       </div>
     </footer>

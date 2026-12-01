@@ -1,6 +1,6 @@
 import { imageObjectLicensing } from "@/lib/schemaImageLicensing";
 
-const BASE = "https://w88game.com.pk";
+const BASE = "https://pakgetapk.com.pk";
 
 function safeJsonLd(obj: object): string {
   return JSON.stringify(obj).replace(/</g, "\\u003c");
@@ -24,7 +24,7 @@ export default function BlogPostSchema({
   slug,
   datePublished,
   dateModified,
-  image = `${BASE}/w88-game-guide.webp`,
+  image = `${BASE}/pakget-logo.webp`,
   breadcrumbOnly = false,
   articleBody,
 }: BlogPostSchemaProps) {
@@ -46,15 +46,15 @@ export default function BlogPostSchema({
     description,
     url,
     image,
-    author: { "@type": "Organization", name: "W88 Game", url: BASE },
+    author: { "@type": "Organization", name: "Pakget", url: BASE },
     publisher: {
       "@type": "Organization",
-      name: "W88 Game",
+      name: "Pakget",
       logo: {
         "@type": "ImageObject",
-        url: `${BASE}/w88-game-guide.webp`,
+        url: `${BASE}/pakget-logo.webp`,
         ...imageObjectLicensing,
-        creditText: "W88 Game logo",
+        creditText: "Pakget logo",
       },
     },
     datePublished,

@@ -4,20 +4,20 @@
 
 :root {
   --foreground-rgb: 255, 255, 255;
-  --background-start-rgb: 16, 14, 12;
-  --background-end-rgb: 16, 14, 12;
-  --color-primary: #100E0C;
-  --color-accent: #FFC933;
-  --color-card: #1C1814;
-  --color-cta: #FF8A45;
-  --color-cta-icon: #FF5C2B;
+  --background-start-rgb: 7, 17, 31;
+  --background-end-rgb: 7, 17, 31;
+  --color-primary: #07111F;
+  --color-accent: #2F80FF;
+  --color-card: #0F1A2C;
+  --color-cta: #3B9EFF;
+  --color-cta-icon: #1E6FFF;
 }
 
 body {
   color: rgb(var(--foreground-rgb));
   background:
-    radial-gradient(900px 420px at 12% -8%, rgba(255, 201, 51, 0.12), transparent 55%),
-    radial-gradient(700px 360px at 100% 0%, rgba(255, 138, 69, 0.10), transparent 50%),
+    radial-gradient(900px 420px at 12% -8%, rgba(47, 128, 255, 0.16), transparent 55%),
+    radial-gradient(700px 360px at 100% 0%, rgba(59, 158, 255, 0.12), transparent 50%),
     linear-gradient(
       to bottom,
       transparent,
@@ -72,16 +72,16 @@ footer {
 }
 
 .stat-card {
-  background: rgba(28, 24, 20, 0.92);
+  background: rgba(15, 26, 44, 0.92);
   border-radius: 0.75rem;
   padding: 1.5rem;
   transition: all 0.3s ease;
-  border: 1px solid rgba(255, 201, 51, 0.12);
+  border: 1px solid rgba(47, 128, 255, 0.18);
 }
 
 .stat-card:hover {
   transform: translateY(-5px);
-  box-shadow: 0 10px 24px rgba(255, 138, 69, 0.18);
+  box-shadow: 0 10px 24px rgba(30, 111, 255, 0.22);
 }
 
 /* Prevent layout shift by ensuring content takes up space */

@@ -7,10 +7,10 @@ import MobileNavigation from './MobileNavigation';
 
 const navLinks = [
   { href: '/', label: 'Home' },
-  { href: '/download-w88-game', label: 'Download' },
-  { href: '/deposit-money-in-w88-game', label: 'Deposit' },
-  { href: '/withdraw-money-from-w88-game', label: 'Withdraw' },
-  { href: '/w88-game-for-pc', label: 'PC Version' },
+  { href: '/download-pakget', label: 'Download' },
+  { href: '/deposit-money-in-pakget', label: 'Deposit' },
+  { href: '/withdraw-money-from-pakget', label: 'Withdraw' },
+  { href: '/pakget-for-pc', label: 'PC Version' },
   { href: '/about-us', label: 'About Us' },
   { href: '/blog', label: 'Blog' },
   { href: '/contact-us', label: 'Contact Us' },
@@ -25,23 +25,22 @@ export default function Header() {
   };
 
   return (
-    <header className="bg-primary py-3 px-4 md:px-8 sticky top-0 z-30 border-b border-gray-800">
-      <div className="container mx-auto flex justify-between items-center">
-        <Link href="/" className="flex items-center gap-2">
-          <div className="relative h-11 w-11 overflow-hidden rounded-lg bg-black">
-            <Image
-              src="/w88-game-logo.webp"
-              alt="W88 Game Logo"
-              width={44}
-              height={44}
-              className="object-contain h-11 w-11"
-              priority={true}
-              fetchPriority="high"
-            />
-          </div>
-          <span className="text-accent text-xl md:text-2xl font-bold">
-            W88 Game
-          </span>
+    <header className="bg-primary py-2.5 px-4 md:py-3 md:px-8 sticky top-0 z-30 border-b border-gray-800">
+      <div className="container mx-auto flex justify-between items-center gap-3 md:gap-6">
+        <Link
+          href="/"
+          className="flex items-center min-w-0 flex-1 md:flex-none md:shrink-0"
+        >
+          <Image
+            src="/pakget-header-logo.webp"
+            alt="PakGetAPK.com.pk"
+            width={990}
+            height={121}
+            className="h-4 w-auto max-w-[min(48vw,140px)] object-contain object-left sm:h-[18px] sm:max-w-[160px] md:h-5 md:max-w-[180px] lg:h-6 lg:max-w-[200px]"
+            priority={true}
+            fetchPriority="high"
+            sizes="(max-width: 640px) 140px, (max-width: 768px) 160px, (max-width: 1024px) 180px, 200px"
+          />
         </Link>
 
         <nav className="hidden md:flex space-x-8">
