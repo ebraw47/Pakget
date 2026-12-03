@@ -74,8 +74,8 @@ export default function ScreenshotGallery({
         }}
       >
         <div
-          className={`mx-auto flex items-center justify-center bg-gradient-to-b from-[#0B1628] to-[#07111F] ${
-            isPortrait ? 'min-h-[420px] sm:min-h-[520px]' : 'min-h-[180px] sm:min-h-[240px]'
+          className={`mx-auto flex items-center justify-center bg-gradient-to-b from-[#0B1628] to-[#07111F] px-2 py-3 sm:px-4 sm:py-4 ${
+            isPortrait ? 'min-h-[360px] sm:min-h-[480px]' : 'min-h-[140px] sm:min-h-[220px]'
           }`}
         >
           <Image
@@ -87,12 +87,12 @@ export default function ScreenshotGallery({
             height={current.height}
             className={`h-auto w-full object-contain transition-opacity duration-300 ${
               isPortrait
-                ? 'max-h-[560px] max-w-[320px] sm:max-w-[360px]'
-                : 'max-h-[280px] sm:max-h-[320px]'
+                ? 'max-h-[min(70vh,480px)] max-w-[280px] sm:max-w-[320px]'
+                : 'max-h-[160px] sm:max-h-[240px] md:max-h-[280px]'
             }`}
             priority={index === 0}
             quality={85}
-            sizes="(max-width: 768px) 90vw, 720px"
+            sizes="(max-width: 768px) 94vw, 720px"
           />
         </div>
 
@@ -126,47 +126,59 @@ export default function ScreenshotGallery({
           </span>
         </p>
 
-        <div className="flex flex-wrap items-center justify-center gap-2">
+        <div className="flex flex-wrap items-center justify-center gap-1">
           {slides.map((slide, i) => (
             <button
               key={slide.src}
               type="button"
               aria-label={`Show ${slide.title}`}
-              aria-current={i === index}
+              aria-current={i === index ? 'true' : undefined}
               onClick={() => goTo(i)}
-              className={`h-2.5 rounded-full transition-all ${
-                i === index
-                  ? 'w-7 bg-[#2F80FF]'
-                  : 'w-2.5 bg-gray-600 hover:bg-[#3B9EFF]'
-              }`}
-            />
-          ))}
-        </div>
-
-        <div className="mt-2 flex gap-2 overflow-x-auto pb-1 max-w-full px-1">
-          {slides.map((slide, i) => (
-            <button
-              key={`thumb-${slide.src}`}
-              type="button"
-              onClick={() => goTo(i)}
-              aria-label={`Thumbnail ${slide.title}`}
-              className={`relative h-16 w-12 shrink-0 overflow-hidden rounded-lg border transition sm:h-20 sm:w-14 ${
-                i === index
-                  ? 'border-[#2F80FF] ring-2 ring-[#2F80FF]/40'
-                  : 'border-gray-700 opacity-70 hover:opacity-100'
-              }`}
+              className="group flex h-11 w-11 items-center justify-center rounded-full"
             >
-              <Image
-                src={slide.src}
-                alt=""
-                width={slide.width}
-                height={slide.height}
-                className="h-full w-full object-cover"
-                loading="lazy"
-                sizes="56px"
+              <span
+                aria-hidden="true"
+                className={`rounded-full transition-all ${
+                  i === index
+                    ? 'h-2.5 w-7 bg-[#2F80FF]'
+                    : 'h-2.5 w-2.5 bg-gray-600 group-hover:bg-[#3B9EFF]'
+                }`}
               />
             </button>
           ))}
+        </div>
+
+        <div className="mt-2 flex max-w-full gap-2 overflow-x-auto px-1 pb-1">
+          {slides.map((slide, i) => {
+            const thumbPortrait = slide.height > slide.width;
+            return (
+              <button
+                key={`thumb-${slide.src}`}
+                type="button"
+                onClick={() => goTo(i)}
+                aria-label={`Thumbnail ${slide.title}`}
+                className={`relative shrink-0 overflow-hidden rounded-lg border transition ${
+                  thumbPortrait
+                    ? 'h-16 w-12 sm:h-20 sm:w-14'
+                    : 'h-12 w-24 sm:h-14 sm:w-28'
+                } ${
+                  i === index
+                    ? 'border-[#2F80FF] ring-2 ring-[#2F80FF]/40'
+                    : 'border-gray-700 opacity-70 hover:opacity-100'
+                }`}
+              >
+                <Image
+                  src={slide.src}
+                  alt=""
+                  width={slide.width}
+                  height={slide.height}
+                  className="h-full w-full object-cover"
+                  loading="lazy"
+                  sizes={thumbPortrait ? '56px' : '112px'}
+                />
+              </button>
+            );
+          })}
         </div>
       </div>
     </div>

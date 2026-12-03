@@ -328,20 +328,20 @@ export default function DownloadPage() {
             </div>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-10 max-w-4xl mx-auto">
+          <div className="mt-10 flex flex-wrap items-start justify-center gap-6 sm:gap-8">
             <PhoneScreenshot
               src="/pakgetapk-game-regsiter.webp"
               alt="Pakget account registration screen on Android"
               title="Pakget registration screen"
-              width={480}
-              height={754}
+              width={960}
+              height={1508}
             />
             <PhoneScreenshot
               src="/pakgetapk-game-login.webp"
               alt="Pakget login screen with mobile account access"
               title="Pakget login screen"
-              width={326}
-              height={512}
+              width={651}
+              height={1024}
             />
           </div>
         </div>

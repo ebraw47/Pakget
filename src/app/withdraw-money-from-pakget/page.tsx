@@ -58,8 +58,8 @@ export default function WithdrawMoneyPage() {
               src="/pakgetapk-game-withdrawl.webp"
               alt="Pakget account wallet showing the withdrawal shortcut and balance controls"
               title="Pakget account and withdrawal controls"
-              width={850}
-              height={395}
+              width={960}
+              height={1508}
               priority
               className="mt-10"
             />
@@ -183,20 +183,20 @@ export default function WithdrawMoneyPage() {
             <p className="text-lg text-gray-300 text-center mb-10 max-w-3xl mx-auto">
               Screenshot your Withdraw and binding screens before the first payout. Run a small test cash-out to confirm JazzCash or EasyPaisa routing—winnings are never guaranteed.
             </p>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div className="flex flex-wrap items-start justify-center gap-6 sm:gap-8">
               <PhoneScreenshot
                 src="/pakgetapk-game-withdrawl.webp"
                 alt="Pakget withdrawal screen with payout channel options"
                 title="Pakget withdrawal screen"
-                width={480}
-                height={754}
+                width={960}
+                height={1508}
               />
               <PhoneScreenshot
                 src="/pakgetapk-game-withdrawl_1.webp"
                 alt="Pakget wallet binding screen for JazzCash or EasyPaisa"
                 title="Pakget payout binding screen"
-                width={480}
-                height={754}
+                width={960}
+                height={1508}
               />
             </div>
           </div>

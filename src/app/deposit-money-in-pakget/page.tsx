@@ -60,8 +60,8 @@ export default function DepositMoneyPage() {
               src="/pakgetapk-game-deposit_1.webp"
               alt="Pakget deposit screen showing JazzCash and EasyPaisa wallet options"
               title="Deposit money in Pakget with Pakistani mobile wallets"
-              width={850}
-              height={395}
+              width={960}
+              height={1508}
               priority
               className="mt-10"
             />
@@ -121,7 +121,45 @@ export default function DepositMoneyPage() {
                   <div className="flex-shrink-0 w-12 h-12 bg-[#0F1A2C] text-white rounded-full flex items-center justify-center text-xl font-bold mr-6" aria-hidden="true">3</div>
                   <div className="flex-1">
                     <h3 className="text-2xl font-bold text-white mb-3">Pick JazzCash, EasyPaisa or Crypto</h3>
-                    <p className="text-gray-300 leading-relaxed">Select the wallet you actually use, or choose crypto if your deposit screen lists USDT or similar options. Scan-with-wallet routes may appear when standard channels are busy during peak hours.</p>
+                    <p className="text-gray-300 leading-relaxed mb-4">Select the wallet you actually use, or choose crypto if your deposit screen lists USDT or similar options. Scan-with-wallet routes may appear when standard channels are busy during peak hours.</p>
+                    <div className="flex flex-wrap items-center gap-3">
+                      <a
+                        href="https://www.jazzcash.com.pk/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex rounded-xl bg-white p-2 transition hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2F80FF]"
+                        aria-label="Open official JazzCash website"
+                      >
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                        <img
+                          src="/wallets/jazzcash-logo.svg"
+                          alt="Official JazzCash logo"
+                          width={220}
+                          height={56}
+                          className="h-9 w-auto object-contain"
+                          loading="lazy"
+                          decoding="async"
+                        />
+                      </a>
+                      <a
+                        href="https://easypaisa.com.pk/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex rounded-xl bg-white p-2 transition hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2F80FF]"
+                        aria-label="Open official EasyPaisa website"
+                      >
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                        <img
+                          src="/wallets/easypaisa-logo.svg"
+                          alt="Official EasyPaisa logo"
+                          width={240}
+                          height={56}
+                          className="h-9 w-auto object-contain"
+                          loading="lazy"
+                          decoding="async"
+                        />
+                      </a>
+                    </div>
                   </div>
                 </div>
               </li>
@@ -179,20 +217,20 @@ export default function DepositMoneyPage() {
             <p className="text-lg text-gray-300 text-center mb-10 max-w-3xl mx-auto">
               Deposit layouts change slightly by APK build. Compare your Wallet screen to the captures below—mobile wallets and crypto may appear on separate tabs.
             </p>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div className="flex flex-wrap items-start justify-center gap-6 sm:gap-8">
               <PhoneScreenshot
                 src="/pakgetapk-game-deposit_1.webp"
                 alt="Pakget deposit screen with JazzCash and EasyPaisa preset amounts"
                 title="Pakget JazzCash and EasyPaisa deposit screen"
-                width={480}
-                height={754}
+                width={960}
+                height={1508}
               />
               <PhoneScreenshot
                 src="/pakgetapk-game-deposit-crypto.webp"
                 alt="Pakget crypto deposit screen with USDT style top-up options"
                 title="Pakget crypto deposit screen"
-                width={480}
-                height={754}
+                width={960}
+                height={1508}
               />
             </div>
           </div>

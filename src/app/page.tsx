@@ -2,11 +2,13 @@ import Image from "next/image";
 import Link from "next/link";
 import Script from "next/script";
 import type { Metadata } from "next";
+import PhoneScreenshot from "@/components/PhoneScreenshot";
 import ScreenshotGallery from "@/components/ScreenshotGallery";
 import { imageObjectLicensing } from "@/lib/schemaImageLicensing";
 import {
   APK_DETAILS,
   APP_SCREENSHOTS,
+  APP_UI_SHOTS,
   BONUSES,
   CONS,
   DEPOSIT_STEPS,
@@ -195,9 +197,14 @@ export default function Home() {
         softwareVersion: "Latest 2026",
         fileSize: "12MB",
         description: HOME_META.description,
-        screenshot: APP_SCREENSHOTS.map(
-          (shot) => `https://pakgetapk.com.pk${shot.src}`,
-        ),
+        screenshot: [
+          ...Object.values(APP_UI_SHOTS).map(
+            (shot) => `https://pakgetapk.com.pk${shot.src}`,
+          ),
+          ...APP_SCREENSHOTS.map(
+            (shot) => `https://pakgetapk.com.pk${shot.src}`,
+          ),
+        ],
         author: {
           "@type": "Organization",
           name: "Pakget",
@@ -252,73 +259,75 @@ export default function Home() {
         />
 
         <div className="relative z-10 mx-auto max-w-7xl px-4 py-10 md:px-8 md:py-16">
-          <div className="md:flex md:items-center md:justify-between md:space-x-12 lg:space-x-20">
-            <div className="md:w-1/2 space-y-6">
-              <div className="space-y-4">
-                <h1 className="sr-only">Pakget</h1>
-                <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold drop-shadow-[0_2px_12px_rgba(0,0,0,0.8)]">
-                  <span className="text-[#2F80FF]">
-                    Download APK for Android
-                  </span>{" "}
-                  <span className="text-white">
-                    &amp; Play Real Money Games in Pakistan 2026
-                  </span>
-                </h2>
-              </div>
-
-              <p className="text-lg text-gray-200 leading-relaxed drop-shadow-[0_1px_8px_rgba(0,0,0,0.7)]">
-                <Link href="/" className="text-accent hover:underline">
-                  Pakget
-                </Link>{" "}
-                is a rising Android gaming APK in Pakistan with Aviator,
-                hot lobby games, mystery bonuses and invite rewards in one
-                install. Fund your wallet with JazzCash, EasyPaisa or crypto,
-                then withdraw after verified play. This guide covers the
-                official APK path, account setup, payments and safety checks
-                for the latest 2026 build.
-              </p>
-
-              <div className="flex justify-center my-8 md:justify-start">
-                <DownloadButton />
-              </div>
-
-              <div className="flex flex-row gap-4 justify-center md:justify-start mt-8 mb-4">
-                <div className="bg-black/55 backdrop-blur-sm border border-white/10 p-6 rounded-2xl text-center flex-1 max-w-[180px]">
-                  <div className="text-white text-2xl font-bold mb-1">100K+</div>
-                  <div className="text-gray-300 text-sm">Downloads</div>
-                </div>
-                <div className="bg-black/55 backdrop-blur-sm border border-white/10 p-6 rounded-2xl text-center flex-1 max-w-[180px]">
-                  <div className="text-[#2F80FF] text-2xl font-bold mb-1">
-                    4.1★
-                  </div>
-                  <div className="text-gray-300 text-sm">18K+ Ratings</div>
-                </div>
-                <div className="bg-black/55 backdrop-blur-sm border border-white/10 p-6 rounded-2xl text-center flex-1 max-w-[180px]">
-                  <div className="text-white text-2xl font-bold mb-1">~12MB</div>
-                  <div className="text-gray-300 text-sm">App Size</div>
-                </div>
-              </div>
-
-              <p className="text-gray-300 text-sm text-center md:text-left italic">
-                Free · Android · Aviator &amp; Hot Games · Available for Android
-                devices
-              </p>
+          <div className="mx-auto max-w-3xl space-y-6 text-center md:max-w-4xl md:text-left">
+            <div className="space-y-4">
+              <h1 className="sr-only">Pakget</h1>
+              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold drop-shadow-[0_2px_12px_rgba(0,0,0,0.8)]">
+                <span className="text-[#2F80FF]">
+                  Download APK for Android
+                </span>{" "}
+                <span className="text-white">
+                  &amp; Play Real Money Games in Pakistan 2026
+                </span>
+              </h2>
             </div>
 
-            <figure className="mt-10 md:mt-0 md:w-1/2 flex flex-col items-center md:items-end">
+            <p className="text-lg text-gray-200 leading-relaxed drop-shadow-[0_1px_8px_rgba(0,0,0,0.7)]">
+              <Link href="/" className="text-accent hover:underline">
+                Pakget
+              </Link>{" "}
+              is a rising Android gaming APK in Pakistan with Aviator, hot
+              lobby games, mystery bonuses and invite rewards in one install.
+              Fund your wallet with JazzCash, EasyPaisa or crypto, then
+              withdraw after verified play. This guide covers the official APK
+              path, account setup, payments and safety checks for the latest
+              2026 build.
+            </p>
+
+            <div className="flex justify-center md:justify-start">
+              <DownloadButton />
+            </div>
+
+            <figure className="flex justify-center md:justify-start">
               <Image
                 src={HERO_IMAGE.src}
                 alt={HERO_IMAGE.alt}
                 title="Pakget"
                 width={HERO_IMAGE.width}
                 height={HERO_IMAGE.height}
-                className="h-auto w-[220px] sm:w-[260px] md:w-[300px] lg:w-[340px] object-contain drop-shadow-[0_20px_50px_rgba(47,128,255,0.25)]"
+                className="h-auto w-[200px] sm:w-[240px] md:w-[280px] object-contain drop-shadow-[0_20px_50px_rgba(47,128,255,0.25)]"
                 priority
                 fetchPriority="high"
                 quality={95}
-                sizes="(max-width: 768px) 260px, 340px"
+                sizes="(max-width: 768px) 200px, 280px"
               />
             </figure>
+
+            <div className="flex flex-row gap-3 sm:gap-4 justify-center md:justify-start">
+              <div className="bg-black/55 backdrop-blur-sm border border-white/10 p-4 sm:p-6 rounded-2xl text-center flex-1 max-w-[180px]">
+                <div className="text-white text-xl sm:text-2xl font-bold mb-1">
+                  100K+
+                </div>
+                <div className="text-gray-300 text-sm">Downloads</div>
+              </div>
+              <div className="bg-black/55 backdrop-blur-sm border border-white/10 p-4 sm:p-6 rounded-2xl text-center flex-1 max-w-[180px]">
+                <div className="text-[#2F80FF] text-xl sm:text-2xl font-bold mb-1">
+                  4.1★
+                </div>
+                <div className="text-gray-300 text-sm">18K+ Ratings</div>
+              </div>
+              <div className="bg-black/55 backdrop-blur-sm border border-white/10 p-4 sm:p-6 rounded-2xl text-center flex-1 max-w-[180px]">
+                <div className="text-white text-xl sm:text-2xl font-bold mb-1">
+                  ~12MB
+                </div>
+                <div className="text-gray-300 text-sm">App Size</div>
+              </div>
+            </div>
+
+            <p className="text-gray-300 text-sm text-center md:text-left italic">
+              Free · Android · Aviator &amp; Hot Games · Available for Android
+              devices
+            </p>
           </div>
         </div>
       </section>
@@ -481,8 +490,8 @@ export default function Home() {
             Pakget App Screenshot Gallery
           </h2>
           <p className="mx-auto mb-10 max-w-2xl text-center text-gray-300">
-            Swipe or use the arrows to browse registration, login, deposits,
-            withdrawals, Aviator, bonuses and invite screens from the Pakget app.
+            Swipe or use the arrows to browse Aviator, mystery bonus,
+            recommendation, redeem-code and invite banners from Pakgetapk.com.pk.
           </p>
           <ScreenshotGallery slides={APP_SCREENSHOTS} />
         </div>
@@ -665,9 +674,9 @@ export default function Home() {
           <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">
             Create an Account and Login on Pakget
           </h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            <div className="bg-[#0F1A2C] p-6 rounded-lg">
-              <h3 className="text-xl font-semibold mb-4 text-[#2F80FF]">
+          <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
+            <div className="bg-[#0F1A2C] p-5 sm:p-6 rounded-lg space-y-5">
+              <h3 className="text-xl font-semibold text-[#2F80FF]">
                 Registration Steps
               </h3>
               <ol className="list-decimal pl-5 space-y-2 text-gray-300">
@@ -675,9 +684,16 @@ export default function Home() {
                   <li key={step}>{step}</li>
                 ))}
               </ol>
+              <PhoneScreenshot
+                src={APP_UI_SHOTS.register.src}
+                alt={APP_UI_SHOTS.register.alt}
+                title={APP_UI_SHOTS.register.title}
+                width={APP_UI_SHOTS.register.width}
+                height={APP_UI_SHOTS.register.height}
+              />
             </div>
-            <div className="bg-[#0F1A2C] p-6 rounded-lg">
-              <h3 className="text-xl font-semibold mb-4 text-[#2F80FF]">
+            <div className="bg-[#0F1A2C] p-5 sm:p-6 rounded-lg space-y-5">
+              <h3 className="text-xl font-semibold text-[#2F80FF]">
                 Login Steps
               </h3>
               <ol className="list-decimal pl-5 space-y-2 text-gray-300">
@@ -685,6 +701,13 @@ export default function Home() {
                   <li key={step}>{step}</li>
                 ))}
               </ol>
+              <PhoneScreenshot
+                src={APP_UI_SHOTS.login.src}
+                alt={APP_UI_SHOTS.login.alt}
+                title={APP_UI_SHOTS.login.title}
+                width={APP_UI_SHOTS.login.width}
+                height={APP_UI_SHOTS.login.height}
+              />
             </div>
           </div>
           <p className="text-gray-300 mt-6">
@@ -712,10 +735,42 @@ export default function Home() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {PAYMENT_METHODS.map((method) => (
                 <div key={method.title} className="bg-[#0F1A2C] p-6 rounded-lg">
+                  {"href" in method && method.href && method.logoSrc ? (
+                    <a
+                      href={method.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mb-4 inline-flex rounded-xl bg-white/95 p-2 transition hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2F80FF]"
+                      aria-label={`Open official ${method.title} website`}
+                    >
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
+                        src={method.logoSrc}
+                        alt={method.logoAlt}
+                        width={method.logoWidth}
+                        height={method.logoHeight}
+                        className="h-10 w-auto object-contain sm:h-11"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </a>
+                  ) : null}
                   <h3 className="text-xl font-semibold mb-3 text-[#2F80FF]">
                     {method.title}
                   </h3>
                   <p className="text-gray-300">{method.body}</p>
+                  {"href" in method && method.href ? (
+                    <p className="mt-3">
+                      <a
+                        href={method.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-sm font-medium text-accent"
+                      >
+                        Official {method.title} site
+                      </a>
+                    </p>
+                  ) : null}
                 </div>
               ))}
             </div>
@@ -740,7 +795,23 @@ export default function Home() {
                 <li key={step}>{step}</li>
               ))}
             </ol>
-            <p className="text-gray-300">
+            <div className="mt-6 flex flex-wrap items-start justify-center gap-6 sm:gap-8">
+              <PhoneScreenshot
+                src={APP_UI_SHOTS.deposit.src}
+                alt={APP_UI_SHOTS.deposit.alt}
+                title={APP_UI_SHOTS.deposit.title}
+                width={APP_UI_SHOTS.deposit.width}
+                height={APP_UI_SHOTS.deposit.height}
+              />
+              <PhoneScreenshot
+                src={APP_UI_SHOTS.depositCrypto.src}
+                alt={APP_UI_SHOTS.depositCrypto.alt}
+                title={APP_UI_SHOTS.depositCrypto.title}
+                width={APP_UI_SHOTS.depositCrypto.width}
+                height={APP_UI_SHOTS.depositCrypto.height}
+              />
+            </div>
+            <p className="text-gray-300 mt-6">
               Full deposit screenshots and troubleshooting live on the{" "}
               <Link
                 href="/deposit-money-in-pakget"
@@ -761,7 +832,23 @@ export default function Home() {
                 <li key={step}>{step}</li>
               ))}
             </ol>
-            <p className="text-gray-300">
+            <div className="mt-6 flex flex-wrap items-start justify-center gap-6 sm:gap-8">
+              <PhoneScreenshot
+                src={APP_UI_SHOTS.withdraw.src}
+                alt={APP_UI_SHOTS.withdraw.alt}
+                title={APP_UI_SHOTS.withdraw.title}
+                width={APP_UI_SHOTS.withdraw.width}
+                height={APP_UI_SHOTS.withdraw.height}
+              />
+              <PhoneScreenshot
+                src={APP_UI_SHOTS.withdrawStatus.src}
+                alt={APP_UI_SHOTS.withdrawStatus.alt}
+                title={APP_UI_SHOTS.withdrawStatus.title}
+                width={APP_UI_SHOTS.withdrawStatus.width}
+                height={APP_UI_SHOTS.withdrawStatus.height}
+              />
+            </div>
+            <p className="text-gray-300 mt-6">
               See limits, binding tips and cash-out checks on the{" "}
               <Link
                 href="/withdraw-money-from-pakget"

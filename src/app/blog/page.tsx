@@ -3,9 +3,9 @@ import Link from "next/link";
 import { BLOG_POSTS } from "@/content/blog-posts";
 
 export const metadata: Metadata = {
-  title: "Pakget Blog: Pakistan Account, Payment & Safety Guides",
+  title: "Pakget Blog: APK Install, Account, Payment & Safety Guides",
   description:
-    "Original Pakget guides covering registration and login, bonuses and invite rewards, JazzCash/EasyPaisa payments, and safety checks for Pakistan.",
+    "Original Pakget guides for Pakistan: APK install and safety, lag fixes, beginner controls, updates, registration, bonuses, JazzCash/EasyPaisa, and account security.",
   keywords: [
     "Pakget blog",
     "Pakget registration",
@@ -71,9 +71,10 @@ export default function BlogPage() {
           Pakget Blog
         </h1>
         <p className="max-w-3xl text-lg leading-8 text-gray-300">
-          Focused guides answer what Pakistani users search most: account setup,
-          promo and invite rules, JazzCash and EasyPaisa payments, and safety.
-          Play responsibly—no guide promises guaranteed winnings.
+          Focused guides for Pakistani users: APK install and safety, performance
+          tips, beginner lobby controls, update checks, account setup, promos,
+          JazzCash and EasyPaisa payments, and responsible play. No guide
+          promises guaranteed winnings.
         </p>
       </header>
 

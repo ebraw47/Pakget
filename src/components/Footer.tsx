@@ -110,11 +110,10 @@ export default function Footer() {
               href={DOWNLOAD_URL}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Download Pakget app for Android"
               className="download-btn bg-transparent hover:bg-[#3B9EFF]/10 text-white font-bold py-3 px-6 rounded-full inline-flex items-center transition-all shadow-lg hover:shadow-xl border-2 border-[#3B9EFF]"
             >
               <span>DOWNLOAD NOW</span>
-              <div className="download-icon ml-2 bg-[#1E6FFF] rounded-full p-2">
+              <div className="download-icon ml-2 bg-[#1E6FFF] rounded-full p-2" aria-hidden="true">
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
                 </svg>

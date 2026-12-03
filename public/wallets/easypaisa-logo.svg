@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 56" role="img" aria-label="EasyPaisa">
+  <rect width="240" height="56" rx="10" fill="#6CBE45"/>
+  <circle cx="28" cy="28" r="14" fill="#FFFFFF"/>
+  <path d="M22 28c3-6 9-9 14-8-2 5-6 9-12 11-1-1-2-2-2-3z" fill="#6CBE45"/>
+  <text x="138" y="36" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" letter-spacing="0.4">easypaisa</text>
+</svg>

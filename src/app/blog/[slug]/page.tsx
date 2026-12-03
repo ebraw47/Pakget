@@ -43,6 +43,62 @@ const BLOG_IMAGES = {
     width: 960,
     height: 1508,
   },
+  "how-to-install-apk-xapk-obb-android": {
+    src: "/pakgetapk-game-regsiter.webp",
+    alt: "Pakget registration screen used in the Android install guide",
+    title: "Pakget Android install guide art",
+    width: 960,
+    height: 1508,
+  },
+  "fix-app-not-installed-apk-errors": {
+    src: "/pakgetapk-game-login.webp",
+    alt: "Pakget login screen referenced while fixing APK install errors",
+    title: "Pakget APK error fix guide art",
+    width: 651,
+    height: 1024,
+  },
+  "check-apk-file-safe-before-installing": {
+    src: "/pakgetapk-game-regsiter.webp",
+    alt: "Pakget app screen used while explaining APK safety checks",
+    title: "Pakget APK safety checklist art",
+    width: 960,
+    height: 1508,
+  },
+  "best-settings-fix-lag-boost-fps-android": {
+    src: "/pakgetapk-slide-aviator.webp",
+    alt: "Pakget Aviator banner used in the Android performance guide",
+    title: "Pakget performance settings guide art",
+    width: 1024,
+    height: 236,
+  },
+  "pakget-beginners-guide-controls-modes-progression": {
+    src: "/pakgetapk-slide-aviator.webp",
+    alt: "Pakget Aviator banner for the beginner controls and modes guide",
+    title: "Pakget beginner guide art",
+    width: 1024,
+    height: 236,
+  },
+  "pakget-latest-update-patch-notes": {
+    src: "/pakgetapk-slide-mystery-bonus.webp",
+    alt: "Pakget promo banner used while summarizing latest update checks",
+    title: "Pakget patch notes guide art",
+    width: 1024,
+    height: 236,
+  },
+  "latest-version-vs-older-versions-download": {
+    src: "/pakget-logo.webp",
+    alt: "Pakget logo used when comparing latest and older APK versions",
+    title: "Pakget version comparison guide art",
+    width: 512,
+    height: 512,
+  },
+  "account-safety-guide-save-progress-avoid-bans": {
+    src: "/pakgetapk-game-login.webp",
+    alt: "Pakget login screen used in the account safety and ban-prevention guide",
+    title: "Pakget account safety guide art",
+    width: 651,
+    height: 1024,
+  },
 } as const;
 
 function renderInternalLinks(

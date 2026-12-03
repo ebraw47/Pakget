@@ -26,6 +26,13 @@ body {
     rgb(var(--background-start-rgb));
 }
 
+/* Inline links must not rely on color alone (Lighthouse link-in-text-block) */
+p a {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+  text-decoration-thickness: from-font;
+}
+
 /* Prevent CLS by ensuring images don't shift layout */
 img {
   max-width: 100%;

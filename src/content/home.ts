@@ -193,10 +193,20 @@ export const PAYMENT_METHODS = [
   {
     title: "JazzCash",
     body: "JazzCash is one of the fastest ways to fund Pakget in Pakistan. Many players already keep a JazzCash balance, so deposits feel familiar. It also works well for withdrawals when your wallet name matches the account. Local wallet support is a major reason Pakget fits Pakistani search intent.",
+    href: "https://www.jazzcash.com.pk/",
+    logoSrc: "/wallets/jazzcash-logo.svg",
+    logoAlt: "Official JazzCash logo",
+    logoWidth: 220,
+    logoHeight: 56,
   },
   {
     title: "EasyPaisa",
     body: "EasyPaisa covers users who prefer Telenor’s wallet ecosystem. Deposit screens usually list EasyPaisa beside JazzCash with clear amount options. Matching the payer mobile number carefully reduces failed credits. EasyPaisa keeps Pakget accessible across different mobile networks.",
+    href: "https://easypaisa.com.pk/",
+    logoSrc: "/wallets/easypaisa-logo.svg",
+    logoAlt: "Official EasyPaisa logo",
+    logoWidth: 240,
+    logoHeight: 56,
   },
   {
     title: "Crypto / Online Wallet Options",
@@ -299,50 +309,54 @@ export const FAQS = [
   },
 ] as const;
 
-/** App screenshots + promo banners shown in the homepage gallery */
-export const APP_SCREENSHOTS = [
-  {
+/** App UI screenshots placed next to matching homepage guides */
+export const APP_UI_SHOTS = {
+  register: {
     src: "/pakgetapk-game-regsiter.webp",
     alt: "Pakget registration screen for Pakistan mobile signup",
     title: "Register Screen",
     width: 960,
     height: 1508,
   },
-  {
+  login: {
     src: "/pakgetapk-game-login.webp",
     alt: "Pakget login screen with mobile account access",
     title: "Login Screen",
     width: 651,
     height: 1024,
   },
-  {
+  deposit: {
     src: "/pakgetapk-game-deposit_1.webp",
     alt: "Pakget deposit screen with local wallet options",
     title: "Deposit Screen",
     width: 960,
     height: 1508,
   },
-  {
+  depositCrypto: {
     src: "/pakgetapk-game-deposit-crypto.webp",
     alt: "Pakget crypto deposit screen for flexible top-ups",
     title: "Crypto Deposit",
     width: 960,
     height: 1508,
   },
-  {
+  withdraw: {
     src: "/pakgetapk-game-withdrawl.webp",
     alt: "Pakget withdrawal screen for JazzCash and EasyPaisa cash-outs",
     title: "Withdraw Screen",
     width: 960,
     height: 1508,
   },
-  {
+  withdrawStatus: {
     src: "/pakgetapk-game-withdrawl_1.webp",
     alt: "Pakget withdrawal confirmation and history screen",
     title: "Withdraw Status",
     width: 960,
     height: 1508,
   },
+} as const;
+
+/** Promo banners shown in the homepage screenshot gallery */
+export const APP_SCREENSHOTS = [
   {
     src: "/pakgetapk-slide-aviator.webp",
     alt: "Pakgetapk.com.pk Aviator promotional banner",

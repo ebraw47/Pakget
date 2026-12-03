@@ -181,6 +181,62 @@ const blogImages: Record<string, SitemapImage[]> = {
       caption: "Pakget deposit artwork for JazzCash and EasyPaisa guide",
     },
   ],
+  "how-to-install-apk-xapk-obb-android": [
+    {
+      path: "/pakgetapk-game-regsiter.webp",
+      title: "Install APK XAPK OBB on Android",
+      caption: "Pakget registration artwork for Android install guides",
+    },
+  ],
+  "fix-app-not-installed-apk-errors": [
+    {
+      path: "/pakgetapk-game-login.webp",
+      title: "Fix App Not Installed errors",
+      caption: "Pakget login artwork for APK troubleshooting guides",
+    },
+  ],
+  "check-apk-file-safe-before-installing": [
+    {
+      path: "/pakgetapk-game-regsiter.webp",
+      title: "Check if an APK is safe",
+      caption: "Pakget artwork for APK safety checklist articles",
+    },
+  ],
+  "best-settings-fix-lag-boost-fps-android": [
+    {
+      path: "/pakgetapk-slide-aviator.webp",
+      title: "Fix lag and boost FPS",
+      caption: "Pakget Aviator banner for Android performance guides",
+    },
+  ],
+  "pakget-beginners-guide-controls-modes-progression": [
+    {
+      path: "/pakgetapk-slide-aviator.webp",
+      title: "Pakget beginner controls guide",
+      caption: "Pakget Aviator banner for beginner progression guides",
+    },
+  ],
+  "pakget-latest-update-patch-notes": [
+    {
+      path: "/pakgetapk-slide-mystery-bonus.webp",
+      title: "Pakget latest update patch notes",
+      caption: "Pakget promo banner for update verification guides",
+    },
+  ],
+  "latest-version-vs-older-versions-download": [
+    {
+      path: "/pakget-logo.webp",
+      title: "Latest vs older Pakget versions",
+      caption: "Pakget logo for version comparison articles",
+    },
+  ],
+  "account-safety-guide-save-progress-avoid-bans": [
+    {
+      path: "/pakgetapk-game-login.webp",
+      title: "Account safety and ban prevention",
+      caption: "Pakget login artwork for account safety guides",
+    },
+  ],
 };
 
 const blogPages: SitemapPage[] = BLOG_POSTS.map((post) => ({
